@@ -3,12 +3,12 @@ NBA: 3697 games
 NHL: 3968 games
 MLB: 7426 games
 CFB: 3058 games
-ESPN nba: saved 7 pregame lines (archive 290)
-ESPN nhl: saved 13 pregame lines (archive 290)
+ESPN nba: saved 8 pregame lines (archive 291)
+ESPN nhl: saved 7 pregame lines (archive 290)
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 10 pregame lines (archive 86)
-ESPN cfb: saved 11 pregame lines (archive 385)
-ESPN ncaab: saved 44 pregame lines (archive 1338)
+ESPN cfb: saved 9 pregame lines (archive 385)
+ESPN ncaab: saved 38 pregame lines (archive 1338)
 NCAAB: 18693 games
 Soccer ESPN fixtures: 38 added
 Soccer: 4138 matches (86 upcoming)
@@ -17,21 +17,21 @@ CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 24 games matched
 Polymarket nfl: 0 games matched
 Kalshi nhl: 53 games matched
-Polymarket nhl: 31 games matched
-Kalshi nba: 31 games matched
+Polymarket nhl: 30 games matched
+Kalshi nba: 34 games matched
 Polymarket nba: 41 games matched
-Kalshi cfb: 25 games matched
-Polymarket cfb: 4 games matched
-Kalshi ncaab: 130 games matched
+Kalshi cfb: 20 games matched
+Polymarket cfb: 6 games matched
+Kalshi ncaab: 165 games matched
 Polymarket ncaab: 0 games matched
-History: 494 games tracked
-Test picks: 0 new, 0 graded, 372 total
+History: 529 games tracked
+Test picks: 0 new, 1 graded, 372 total
 Injuries nfl: 800 players
-Injuries nba: 107 players
-Injuries nhl: 117 players
+Injuries nba: 108 players
+Injuries nhl: 115 players
 Injuries mlb: 144 players
 Weather: 59 outdoor games
-Props: games with lines {'nfl': 5, 'nba': 24, 'nhl': 34}
-Odds API: 35 credits this run; plan used 11240, remaining 8760; budget 18000, reserve 1500
+Props: games with lines {'nfl': 5, 'nba': 23, 'nhl': 33}
+Odds API: 10 credits this run; plan used 11250, remaining 8750; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 85 total
-Lab: 0 new stale-price picks, 0 graded, 14 total
+Lab: 0 new stale-price picks, 1 graded, 14 total
