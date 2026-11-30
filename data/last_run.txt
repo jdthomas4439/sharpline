@@ -10,6 +10,7 @@ ESPN nfl: saved 1 pregame lines (archive 87)
 ESPN cfb: saved 0 pregame lines (archive 385)
 ESPN ncaab: saved 46 pregame lines (archive 1397)
 NCAAB: 18693 games
+  error HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261207 (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)'))) on https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard
   soccer espn skip: could not convert string to float: 'OFF'
 Soccer ESPN fixtures: 56 added
 Soccer: 4156 matches (104 upcoming)
@@ -23,16 +24,16 @@ Kalshi nba: 31 games matched
 Polymarket nba: 32 games matched
 Kalshi cfb: 10 games matched
 Polymarket cfb: 7 games matched
-Kalshi ncaab: 151 games matched
+Kalshi ncaab: 153 games matched
 Polymarket ncaab: 0 games matched
-History: 473 games tracked
+History: 475 games tracked
 Test picks: 0 new, 0 graded, 386 total
 Injuries nfl: 800 players
-Injuries nba: 116 players
+Injuries nba: 115 players
 Injuries nhl: 124 players
 Injuries mlb: 144 players
 Weather: 14 outdoor games
 Props: games with lines {'nfl': 11, 'nba': 33, 'nhl': 24}
-Odds API: 20 credits this run; plan used 12054, remaining 7946; budget 18000, reserve 1500
+Odds API: 16 credits this run; plan used 12070, remaining 7930; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 87 total
 Lab: 0 new stale-price picks (no fresh Pinnacle pull this run), 0 graded, 16 total
