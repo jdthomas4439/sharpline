@@ -35,4 +35,4 @@ Weather: 14 outdoor games
 Props: games with lines {'nfl': 12, 'nba': 33, 'nhl': 36}
 Odds API: 0 credits this run; plan used 11949, remaining 8051; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 87 total
-Lab: 0 new stale-price picks, 0 graded, 16 total
+Lab: 0 new stale-price picks (no fresh Pinnacle pull this run), 0 graded, 16 total
