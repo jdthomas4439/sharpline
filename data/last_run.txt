@@ -8,7 +8,7 @@ ESPN nhl: saved 14 pregame lines (archive 305)
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 1 pregame lines (archive 87)
 ESPN cfb: saved 0 pregame lines (archive 385)
-ESPN ncaab: saved 17 pregame lines (archive 1368)
+ESPN ncaab: saved 32 pregame lines (archive 1383)
 NCAAB: 18693 games
   soccer espn skip: could not convert string to float: 'OFF'
 Soccer ESPN fixtures: 56 added
@@ -17,7 +17,7 @@ Golf: Hero World Challenge (0 players, form for 0, Polymarket 0, Kalshi 0)
 CFB rankings: AP Top 25 (25 teams)
 Kalshi nfl: 15 games matched
 Polymarket nfl: 0 games matched
-Kalshi nhl: 52 games matched
+Kalshi nhl: 53 games matched
 Polymarket nhl: 29 games matched
 Kalshi nba: 31 games matched
 Polymarket nba: 31 games matched
@@ -25,11 +25,11 @@ Kalshi cfb: 10 games matched
 Polymarket cfb: 7 games matched
 Kalshi ncaab: 149 games matched
 Polymarket ncaab: 0 games matched
-History: 467 games tracked
-Test picks: 0 new, 1 graded, 386 total
+History: 470 games tracked
+Test picks: 0 new, 0 graded, 386 total
 Injuries nfl: 800 players
-Injuries nba: 107 players
-Injuries nhl: 126 players
+Injuries nba: 109 players
+Injuries nhl: 104 players
 Injuries mlb: 144 players
 Weather: 14 outdoor games
 Props: games with lines {'nfl': 11, 'nba': 33, 'nhl': 28}
