@@ -21,7 +21,7 @@ Polymarket nhl: 28 games matched
 Kalshi nba: 31 games matched
 Polymarket nba: 31 games matched
 Kalshi cfb: 9 games matched
-Polymarket cfb: 4 games matched
+Polymarket cfb: 5 games matched
 Kalshi ncaab: 150 games matched
 Polymarket ncaab: 0 games matched
 History: 466 games tracked
@@ -32,6 +32,6 @@ Injuries nhl: 126 players
 Injuries mlb: 144 players
 Weather: 13 outdoor games
 Props: games with lines {'nfl': 11, 'nba': 26, 'nhl': 30}
-Odds API: 30 credits this run; plan used 11792, remaining 8208; budget 18000, reserve 1500
+Odds API: 0 credits this run; plan used 11792, remaining 8208; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 87 total
 Lab: 0 new stale-price picks, 0 graded, 16 total
