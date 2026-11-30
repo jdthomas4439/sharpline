@@ -26,13 +26,16 @@ Polymarket cfb: 7 games matched
 Kalshi ncaab: 150 games matched
 Polymarket ncaab: 0 games matched
 History: 467 games tracked
-Test picks: 1 new, 0 graded, 386 total
+Test picks: 0 new, 0 graded, 386 total
 Injuries nfl: 800 players
 Injuries nba: 98 players
-Injuries nhl: 126 players
+Injuries nhl: 109 players
 Injuries mlb: 144 players
-Weather: 14 outdoor games
+  error HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20) on https://api.open-meteo.com/v1/forecast
+  error HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20) on https://api.open-meteo.com/v1/forecast
+Weather: batch 1 failed
+Weather: 0 outdoor games
 Props: games with lines {'nfl': 12, 'nba': 33, 'nhl': 36}
-Odds API: 30 credits this run; plan used 11949, remaining 8051; budget 18000, reserve 1500
+Odds API: 0 credits this run; plan used 11949, remaining 8051; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 87 total
 Lab: 0 new stale-price picks, 0 graded, 16 total
