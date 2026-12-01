@@ -9,6 +9,7 @@ ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 0 pregame lines (archive 87)
 ESPN cfb: saved 0 pregame lines (archive 385)
 ESPN ncaab: saved 52 pregame lines (archive 1413)
+  618 from https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_mens_college_basketball_schedules/mbb_schedule_2025.parquet
 NCAAB: 18693 games
   soccer espn skip: could not convert string to float: 'OFF'
 Soccer ESPN fixtures: 56 added
@@ -29,9 +30,12 @@ History: 368 games tracked
 Test picks: 0 new, 0 graded, 391 total
 Injuries nfl: 800 players
 Injuries nba: 112 players
-Injuries nhl: 121 players
+Injuries nhl: 100 players
 Injuries mlb: 144 players
-Weather: 13 outdoor games
+  error HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20) on https://api.open-meteo.com/v1/forecast
+  error HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20) on https://api.open-meteo.com/v1/forecast
+Weather: batch 1 failed
+Weather: 0 outdoor games
 Props: games with lines {'nfl': 11, 'nba': 22, 'nhl': 21}
 Odds API: 0 credits this run; plan used 100, remaining 19900; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 87 total
