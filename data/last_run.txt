@@ -3,7 +3,7 @@ NBA: 3697 games
 NHL: 3968 games
 MLB: 7426 games
 CFB: 3063 games
-ESPN nba: saved 1 pregame lines (archive 303)
+ESPN nba: saved 8 pregame lines (archive 310)
 ESPN nhl: saved 10 pregame lines (archive 305)
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 0 pregame lines (archive 87)
@@ -23,19 +23,19 @@ Kalshi nba: 43 games matched
 Polymarket nba: 33 games matched
 Kalshi cfb: 10 games matched
 Polymarket cfb: 8 games matched
-Kalshi ncaab: 165 games matched
+Kalshi ncaab: 164 games matched
 Polymarket ncaab: 0 games matched
 History: 497 games tracked
-Test picks: 0 new, 0 graded, 386 total
+Test picks: 0 new, 1 graded, 386 total
 Injuries nfl: 800 players
-Injuries nba: 112 players
+Injuries nba: 113 players
 Injuries nhl: 101 players
 Injuries mlb: 144 players
   error HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20) on https://api.open-meteo.com/v1/forecast
   error HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20) on https://api.open-meteo.com/v1/forecast
 Weather: batch 1 failed
 Weather: 0 outdoor games
-Props: games with lines {'nfl': 11, 'nba': 28, 'nhl': 21}
-Odds API: 5 credits this run; plan used 40, remaining 19960; budget 18000, reserve 1500
+Props: games with lines {'nfl': 11, 'nba': 27, 'nhl': 21}
+Odds API: 0 credits this run; plan used 40, remaining 19960; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 87 total
 Lab: 0 new stale-price picks (no fresh Pinnacle pull this run), 0 graded, 16 total
