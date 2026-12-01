@@ -1,5 +1,8 @@
 NFL: 1631 games
-NBA: 3697 games
+  500 from https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2025.parquet
+  500 from https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2025.parquet
+  500 from https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2025.parquet
+NBA: 2461 games
 NHL: 3968 games
 MLB: 7426 games
 CFB: 3063 games
@@ -32,6 +35,6 @@ Injuries nhl: 121 players
 Injuries mlb: 144 players
 Weather: 13 outdoor games
 Props: games with lines {'nfl': 11, 'nba': 30, 'nhl': 30}
-Odds API: 0 credits this run; plan used 298, remaining 19702; budget 18000, reserve 1500
+Odds API: 30 credits this run; plan used 328, remaining 19672; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 92 total
-Lab: 0 new stale-price picks (no fresh Pinnacle pull this run), 0 graded, 17 total
+Lab: 0 new stale-price picks, 0 graded, 17 total
