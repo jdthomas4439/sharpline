@@ -1,4 +1,7 @@
 NFL: 1631 games
+  618 from https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2025.parquet
+  618 from https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2026.parquet
+  618 from https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2027.parquet
 NBA: 3697 games
 NHL: 3968 games
 MLB: 7426 games
@@ -29,13 +32,10 @@ History: 368 games tracked
 Test picks: 0 new, 0 graded, 391 total
 Injuries nfl: 800 players
 Injuries nba: 112 players
-Injuries nhl: 100 players
+Injuries nhl: 121 players
 Injuries mlb: 144 players
-  error HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20) on https://api.open-meteo.com/v1/forecast
-  error HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20) on https://api.open-meteo.com/v1/forecast
-Weather: batch 1 failed
-Weather: 0 outdoor games
+Weather: 13 outdoor games
 Props: games with lines {'nfl': 11, 'nba': 22, 'nhl': 21}
 Odds API: 0 credits this run; plan used 130, remaining 19870; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 87 total
-Lab: 0 new stale-price picks, 0 graded, 16 total
+Lab: 0 new stale-price picks (no fresh Pinnacle pull this run), 0 graded, 16 total
