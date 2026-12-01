@@ -11,8 +11,8 @@ ESPN cfb: saved 0 pregame lines (archive 385)
 ESPN ncaab: saved 51 pregame lines (archive 1413)
 NCAAB: 18693 games
   soccer espn skip: could not convert string to float: 'OFF'
-Soccer ESPN fixtures: 56 added
-Soccer: 4156 matches (104 upcoming)
+Soccer ESPN fixtures: 45 added
+Soccer: 4157 matches (57 upcoming)
 Golf: Hero World Challenge (20 players, form for 10, Polymarket 19, Kalshi 39)
 CFB rankings: AP Top 25 (25 teams)
 Kalshi nfl: 14 games matched
