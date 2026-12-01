@@ -1,7 +1,4 @@
 NFL: 1631 games
-  618 from https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2025.parquet
-  618 from https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2026.parquet
-  618 from https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_schedules/nba_schedule_2027.parquet
 NBA: 3697 games
 NHL: 3968 games
 MLB: 7426 games
