@@ -3,35 +3,38 @@ NBA: 3697 games
 NHL: 3968 games
 MLB: 7426 games
 CFB: 3063 games
-ESPN nba: saved 8 pregame lines (archive 311)
-ESPN nhl: saved 12 pregame lines (archive 308)
+ESPN nba: saved 6 pregame lines (archive 311)
+ESPN nhl: saved 9 pregame lines (archive 308)
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 0 pregame lines (archive 87)
 ESPN cfb: saved 0 pregame lines (archive 385)
-ESPN ncaab: saved 86 pregame lines (archive 1452)
+ESPN ncaab: saved 65 pregame lines (archive 1452)
 NCAAB: 18693 games
 Soccer ESPN fixtures: 46 added
 Soccer: 4158 matches (58 upcoming)
 Golf: Hero World Challenge (20 players, form for 10, Polymarket 19, Kalshi 39)
-CFB rankings: AP Top 25 (25 teams)
+CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 14 games matched
 Polymarket nfl: 0 games matched
 Kalshi nhl: 50 games matched
 Polymarket nhl: 29 games matched
 Kalshi nba: 37 games matched
-Polymarket nba: 28 games matched
+Polymarket nba: 29 games matched
 Kalshi cfb: 10 games matched
 Polymarket cfb: 8 games matched
-Kalshi ncaab: 237 games matched
+Kalshi ncaab: 247 games matched
 Polymarket ncaab: 0 games matched
-History: 446 games tracked
+History: 457 games tracked
 Test picks: 0 new, 0 graded, 394 total
 Injuries nfl: 800 players
-Injuries nba: 103 players
-Injuries nhl: 122 players
+Injuries nba: 104 players
+Injuries nhl: 98 players
 Injuries mlb: 146 players
-Weather: 13 outdoor games
-Props: games with lines {'nfl': 11, 'nba': 28, 'nhl': 28}
-Odds API: 35 credits this run; plan used 413, remaining 19587; budget 18000, reserve 1500
+  error HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20) on https://api.open-meteo.com/v1/forecast
+  error HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20) on https://api.open-meteo.com/v1/forecast
+Weather: batch 1 failed
+Weather: 0 outdoor games
+Props: games with lines {'nfl': 11, 'nba': 28, 'nhl': 22}
+Odds API: 5 credits this run; plan used 418, remaining 19582; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 92 total
 Lab: 0 new stale-price picks, 0 graded, 17 total
