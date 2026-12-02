@@ -28,8 +28,9 @@ History: 433 games tracked
 Test picks: 0 new, 0 graded, 401 total
 Injuries nfl: 800 players
 Injuries nba: 107 players
-Injuries nhl: 122 players
+Injuries nhl: 97 players
 Injuries mlb: 148 players
+  error HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20) on https://api.open-meteo.com/v1/forecast
 Weather: 13 outdoor games
 Props: games with lines {'nfl': 5, 'nba': 36, 'nhl': 19}
 Odds API: 0 credits this run; plan used 690, remaining 19310; budget 18000, reserve 1500
