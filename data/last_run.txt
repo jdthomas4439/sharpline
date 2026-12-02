@@ -16,25 +16,22 @@ Golf: Hero World Challenge (20 players, form for 10, Polymarket 19, Kalshi 39)
 CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 14 games matched
 Polymarket nfl: 0 games matched
-Kalshi nhl: 55 games matched
-Polymarket nhl: 26 games matched
-Kalshi nba: 34 games matched
+Kalshi nhl: 53 games matched
+Polymarket nhl: 25 games matched
+Kalshi nba: 33 games matched
 Polymarket nba: 27 games matched
 Kalshi cfb: 10 games matched
 Polymarket cfb: 8 games matched
-Kalshi ncaab: 228 games matched
+Kalshi ncaab: 225 games matched
 Polymarket ncaab: 0 games matched
 History: 479 games tracked
-Test picks: 0 new, 1 graded, 394 total
+Test picks: 0 new, 0 graded, 394 total
 Injuries nfl: 800 players
-Injuries nba: 98 players
-Injuries nhl: 99 players
+Injuries nba: 101 players
+Injuries nhl: 123 players
 Injuries mlb: 146 players
-  error HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20) on https://api.open-meteo.com/v1/forecast
-  error HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=20) on https://api.open-meteo.com/v1/forecast
-Weather: batch 1 failed
-Weather: 0 outdoor games
+Weather: 13 outdoor games
 Props: games with lines {'nfl': 11, 'nba': 25, 'nhl': 17}
 Odds API: 0 credits this run; plan used 473, remaining 19527; budget 18000, reserve 1500
-Prop picks: 0 new, 2 graded, 92 total
-Lab: 0 new stale-price picks, 1 graded, 17 total
+Prop picks: 0 new, 1 graded, 92 total
+Lab: 0 new stale-price picks (no fresh Pinnacle pull this run), 0 graded, 17 total
