@@ -5,7 +5,6 @@ MLB: 7426 games
 CFB: 3063 games
 ESPN nba: saved 5 pregame lines (archive 327)
 ESPN nhl: saved 12 pregame lines (archive 320)
-  error HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/baseball/mlb/scoreboard?dates=20261204&limit=500 (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)'))) on https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/scoreboard
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 1 pregame lines (archive 88)
 ESPN cfb: saved 5 pregame lines (archive 390)
@@ -20,16 +19,15 @@ Polymarket nfl: 0 games matched
 Kalshi nhl: 51 games matched
 Polymarket nhl: 29 games matched
 Kalshi nba: 19 games matched
-Polymarket nba: 20 games matched
+Polymarket nba: 21 games matched
 Kalshi cfb: 10 games matched
 Polymarket cfb: 8 games matched
-Kalshi ncaab: 183 games matched
+Kalshi ncaab: 182 games matched
 Polymarket ncaab: 0 games matched
-History: 425 games tracked
-Test picks: 5 new, 0 graded, 408 total
-  error HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/football/nfl/injuries (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)'))) on https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries
+History: 426 games tracked
+Test picks: 0 new, 0 graded, 408 total
 Injuries nfl: 800 players
-Injuries nba: 108 players
+Injuries nba: 107 players
 Injuries nhl: 98 players
 Injuries mlb: 148 players
 Weather: 14 outdoor games
