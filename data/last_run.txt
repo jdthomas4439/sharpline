@@ -3,12 +3,12 @@ NBA: 3697 games
 NHL: 3968 games
 MLB: 7426 games
 CFB: 3063 games
-ESPN nba: saved 2 pregame lines (archive 323)
+ESPN nba: saved 1 pregame lines (archive 323)
 ESPN nhl: saved 12 pregame lines (archive 320)
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 1 pregame lines (archive 88)
 ESPN cfb: saved 0 pregame lines (archive 385)
-ESPN ncaab: saved 22 pregame lines (archive 1497)
+ESPN ncaab: saved 24 pregame lines (archive 1500)
 NCAAB: 18695 games
 Soccer ESPN fixtures: 47 added
 Soccer: 4159 matches (59 upcoming)
@@ -16,16 +16,16 @@ Golf: Hero World Challenge (20 players, form for 10, Polymarket 19, Kalshi 39)
 CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 15 games matched
 Polymarket nfl: 0 games matched
-Kalshi nhl: 53 games matched
-Polymarket nhl: 31 games matched
-Kalshi nba: 24 games matched
-Polymarket nba: 25 games matched
+Kalshi nhl: 51 games matched
+Polymarket nhl: 29 games matched
+Kalshi nba: 20 games matched
+Polymarket nba: 21 games matched
 Kalshi cfb: 10 games matched
 Polymarket cfb: 8 games matched
-Kalshi ncaab: 191 games matched
+Kalshi ncaab: 190 games matched
 Polymarket ncaab: 0 games matched
 History: 450 games tracked
-Test picks: 0 new, 1 graded, 403 total
+Test picks: 0 new, 0 graded, 403 total
 Injuries nfl: 800 players
 Injuries nba: 106 players
 Injuries nhl: 121 players
@@ -33,5 +33,5 @@ Injuries mlb: 148 players
 Weather: 13 outdoor games
 Props: games with lines {'nfl': 1, 'nba': 26, 'nhl': 18}
 Odds API: 0 credits this run; plan used 850, remaining 19150; budget 18000, reserve 1500
-Prop picks: 0 new, 0 graded, 96 total
-Lab: 0 new stale-price picks, 1 graded, 20 total
+Prop picks: 0 new, 4 graded, 96 total
+Lab: 0 new stale-price picks (no fresh Pinnacle pull this run), 0 graded, 20 total
