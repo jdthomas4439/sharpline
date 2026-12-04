@@ -4,7 +4,7 @@ NHL: 3968 games
 MLB: 7426 games
 CFB: 3063 games
 ESPN nba: saved 4 pregame lines (archive 329)
-ESPN nhl: saved 6 pregame lines (archive 326)
+ESPN nhl: saved 15 pregame lines (archive 335)
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 0 pregame lines (archive 88)
 ESPN cfb: saved 10 pregame lines (archive 395)
