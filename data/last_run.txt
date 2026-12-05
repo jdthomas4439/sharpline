@@ -3,7 +3,7 @@ NBA: 3697 games
 NHL: 3968 games
 MLB: 7426 games
 CFB: 3063 games
-ESPN nba: saved 7 pregame lines (archive 334)
+ESPN nba: saved 9 pregame lines (archive 336)
 ESPN nhl: saved 12 pregame lines (archive 336)
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 12 pregame lines (archive 100)
@@ -28,10 +28,10 @@ History: 382 games tracked
 Test picks: 0 new, 0 graded, 421 total
 Injuries nfl: 800 players
 Injuries nba: 100 players
-Injuries nhl: 96 players
+Injuries nhl: 120 players
 Injuries mlb: 148 players
 Weather: 10 outdoor games
 Props: games with lines {'nfl': 1, 'nba': 16, 'nhl': 19}
 Odds API: 0 credits this run; plan used 1595, remaining 18405; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 102 total
-Lab: 0 new stale-price picks, 0 graded, 21 total
+Lab: 0 new stale-price picks (no fresh Pinnacle pull this run), 0 graded, 21 total
