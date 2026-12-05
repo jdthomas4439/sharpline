@@ -3,7 +3,7 @@ NBA: 3697 games
 NHL: 3968 games
 MLB: 7426 games
 CFB: 3063 games
-ESPN nba: saved 3 pregame lines (archive 329)
+ESPN nba: saved 2 pregame lines (archive 329)
 ESPN nhl: saved 13 pregame lines (archive 336)
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 0 pregame lines (archive 88)
@@ -16,22 +16,22 @@ Golf: Hero World Challenge (20 players, form for 10, Polymarket 19, Kalshi 39)
 CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 14 games matched
 Polymarket nfl: 0 games matched
-Kalshi nhl: 53 games matched
+Kalshi nhl: 52 games matched
 Polymarket nhl: 32 games matched
-Kalshi nba: 15 games matched
+Kalshi nba: 14 games matched
 Polymarket nba: 24 games matched
 Kalshi cfb: 10 games matched
-Polymarket cfb: 8 games matched
-Kalshi ncaab: 202 games matched
+Polymarket cfb: 7 games matched
+Kalshi ncaab: 198 games matched
 Polymarket ncaab: 0 games matched
 History: 441 games tracked
-Test picks: 0 new, 3 graded, 416 total
+Test picks: 0 new, 0 graded, 416 total
 Injuries nfl: 800 players
 Injuries nba: 100 players
-Injuries nhl: 119 players
+Injuries nhl: 95 players
 Injuries mlb: 148 players
 Weather: 14 outdoor games
-Props: games with lines {'nfl': 1, 'nba': 18, 'nhl': 22}
-Odds API: 0 credits this run; plan used 1505, remaining 18495; budget 18000, reserve 1500
+Props: games with lines {'nfl': 1, 'nba': 18, 'nhl': 21}
+Odds API: 30 credits this run; plan used 1535, remaining 18465; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 102 total
-Lab: 0 new stale-price picks (no fresh Pinnacle pull this run), 0 graded, 21 total
+Lab: 0 new stale-price picks, 0 graded, 21 total
