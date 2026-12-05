@@ -32,6 +32,6 @@ Injuries nhl: 120 players
 Injuries mlb: 148 players
 Weather: 10 outdoor games
 Props: games with lines {'nfl': 1, 'nba': 18, 'nhl': 31}
-Odds API: 60 credits this run; plan used 1685, remaining 18315; budget 18000, reserve 1500
-Prop picks: 5 new, 0 graded, 107 total
+Odds API: 0 credits this run; plan used 1685, remaining 18315; budget 18000, reserve 1500
+Prop picks: 0 new, 0 graded, 107 total
 Lab: 0 new stale-price picks (no fresh Pinnacle pull this run), 0 graded, 21 total
