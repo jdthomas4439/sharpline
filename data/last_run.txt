@@ -20,7 +20,7 @@ Kalshi nhl: 51 games matched
 Polymarket nhl: 30 games matched
 Kalshi nba: 14 games matched
 Polymarket nba: 23 games matched
-Kalshi cfb: 9 games matched
+Kalshi cfb: 8 games matched
 Polymarket cfb: 6 games matched
 Kalshi ncaab: 201 games matched
 Polymarket ncaab: 0 games matched
