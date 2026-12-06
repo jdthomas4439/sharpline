@@ -17,7 +17,7 @@ CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 28 games matched
 Polymarket nfl: 0 games matched
 Kalshi nhl: 51 games matched
-Polymarket nhl: 20 games matched
+Polymarket nhl: 21 games matched
 Kalshi nba: 28 games matched
 Polymarket nba: 34 games matched
 Kalshi cfb: 1 games matched
@@ -25,15 +25,14 @@ Polymarket cfb: 1 games matched
 Kalshi ncaab: 132 games matched
 Polymarket ncaab: 0 games matched
 History: 420 games tracked
-Test picks: gap agreed with angle on nba|2026-12-06|LAL|OKC (tagged, not logged twice)
-Test picks: 1 dropped, game already picked by another strategy
-Test picks: 0 new, 0 graded, 427 total
+Underdog of the day agreed with an existing pick on nba|2026-12-06|MIL|UTA (tagged); next-best underdog used
+Test picks: 1 new, 0 graded, 428 total
 Injuries nfl: 800 players
 Injuries nba: 93 players
 Injuries nhl: 125 players
 Injuries mlb: 148 players
 Weather: 21 outdoor games
 Props: games with lines {'nfl': 13, 'nba': 14, 'nhl': 34}
-Odds API: 0 credits this run; plan used 2126, remaining 17874; budget 18000, reserve 1500
+Odds API: 30 credits this run; plan used 2156, remaining 17844; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 112 total
-Lab: 0 new stale-price picks (no fresh Pinnacle pull this run), 0 graded, 23 total
+Lab: 1 new stale-price picks, 0 graded, 24 total
