@@ -13,7 +13,7 @@ NCAAB: 18695 games
 Soccer ESPN fixtures: 44 added
 Soccer: 4204 matches (92 upcoming)
 Golf: Hero World Challenge (20 players, form for 10, Polymarket 18, Kalshi 39)
-CFB rankings: Playoff Committee Rankings (25 teams)
+CFB rankings: AP Top 25 (25 teams)
 Kalshi nfl: 28 games matched
 Polymarket nfl: 0 games matched
 Kalshi nhl: 51 games matched
@@ -32,6 +32,6 @@ Injuries nhl: 100 players
 Injuries mlb: 148 players
 Weather: 21 outdoor games
 Props: games with lines {'nfl': 13, 'nba': 14, 'nhl': 34}
-Odds API: 42 credits this run; plan used 2198, remaining 17802; budget 18000, reserve 1500
+Odds API: 0 credits this run; plan used 2198, remaining 17802; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 112 total
 Lab: 0 new stale-price picks (no fresh Pinnacle pull this run), 0 graded, 24 total
