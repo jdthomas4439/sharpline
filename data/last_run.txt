@@ -16,8 +16,8 @@ Golf: Hero World Challenge (20 players, form for 10, Polymarket 0, Kalshi 19)
 CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 17 games matched
 Polymarket nfl: 0 games matched
-Kalshi nhl: 51 games matched
-Polymarket nhl: 20 games matched
+Kalshi nhl: 49 games matched
+Polymarket nhl: 18 games matched
 Kalshi nba: 25 games matched
 Polymarket nba: 32 games matched
 Kalshi cfb: 1 games matched
@@ -28,10 +28,10 @@ History: 440 games tracked
 Test picks: 0 new, 0 graded, 429 total
 Injuries nfl: 800 players
 Injuries nba: 91 players
-Injuries nhl: 127 players
+Injuries nhl: 128 players
 Injuries mlb: 148 players
 Weather: 14 outdoor games
 Props: games with lines {'nfl': 12, 'nba': 11, 'nhl': 22}
 Odds API: 0 credits this run; plan used 2412, remaining 17588; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 112 total
-Lab: 0 new stale-price picks, 0 graded, 24 total
+Lab: 0 new stale-price picks (no fresh Pinnacle pull this run), 0 graded, 24 total
