@@ -12,12 +12,12 @@ ESPN ncaab: saved 43 pregame lines (archive 1723)
 NCAAB: 18695 games
 Soccer ESPN fixtures: 47 added
 Soccer: 4207 matches (47 upcoming)
-Golf: Hero World Challenge (20 players, form for 10, Polymarket 0, Kalshi 19)
+Golf: PGA Tour Q-School presented by Korn Ferry (0 players, form for 0, Polymarket 0, Kalshi 0)
 CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 15 games matched
 Polymarket nfl: 0 games matched
 Kalshi nhl: 50 games matched
-Polymarket nhl: 23 games matched
+Polymarket nhl: 24 games matched
 Kalshi nba: 20 games matched
 Polymarket nba: 32 games matched
 Kalshi cfb: 1 games matched
