@@ -10,7 +10,6 @@ ESPN nfl: saved 1 pregame lines (archive 102)
 ESPN cfb: saved 0 pregame lines (archive 395)
 ESPN ncaab: saved 38 pregame lines (archive 1761)
 NCAAB: 18695 games
-  error HTTPSConnectionPool(host='www.football-data.co.uk', port=443): Read timed out. (read timeout=40) on https://www.football-data.co.uk/mmz4281/2425/D1.csv
 Soccer ESPN fixtures: 47 added
 Soccer: 4207 matches (47 upcoming)
 Golf: PGA Tour Q-School presented by Korn Ferry (161 players, form for 56, Polymarket 0, Kalshi 161)
