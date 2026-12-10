@@ -10,9 +10,14 @@ ESPN nfl: saved 1 pregame lines (archive 102)
 ESPN cfb: saved 0 pregame lines (archive 395)
 ESPN ncaab: saved 15 pregame lines (archive 1776)
 NCAAB: 18770 games
-  error HTTPSConnectionPool(host='www.football-data.co.uk', port=443): Read timed out. (read timeout=40) on https://www.football-data.co.uk/mmz4281/2425/F1.csv
-  error HTTPSConnectionPool(host='www.football-data.co.uk', port=443): Read timed out. (read timeout=40) on https://www.football-data.co.uk/mmz4281/2425/F1.csv
-  error HTTPSConnectionPool(host='www.football-data.co.uk', port=443): Read timed out. (read timeout=40) on https://www.football-data.co.uk/mmz4281/2526/E0.csv
+  error HTTPSConnectionPool(host='www.football-data.co.uk', port=443): Read timed out. (read timeout=40) on https://www.football-data.co.uk/mmz4281/2425/D1.csv
+  error HTTPSConnectionPool(host='www.football-data.co.uk', port=443): Read timed out. (read timeout=40) on https://www.football-data.co.uk/mmz4281/2425/D1.csv
+  error HTTPSConnectionPool(host='www.football-data.co.uk', port=443): Read timed out. (read timeout=40) on https://www.football-data.co.uk/mmz4281/2526/D1.csv
+  error HTTPSConnectionPool(host='www.football-data.co.uk', port=443): Read timed out. (read timeout=40) on https://www.football-data.co.uk/mmz4281/2526/D1.csv
+  error HTTPSConnectionPool(host='www.football-data.co.uk', port=443): Read timed out. (read timeout=40) on https://www.football-data.co.uk/mmz4281/2627/F1.csv
+  error HTTPSConnectionPool(host='www.football-data.co.uk', port=443): Read timed out. (read timeout=40) on https://www.football-data.co.uk/fixtures.csv
+  error HTTPSConnectionPool(host='www.football-data.co.uk', port=443): Read timed out. (read timeout=40) on https://www.football-data.co.uk/fixtures.csv
+  error HTTPSConnectionPool(host='www.football-data.co.uk', port=443): Read timed out. (read timeout=40) on https://www.football-data.co.uk/fixtures.csv
 Soccer ESPN fixtures: 46 added
 Soccer: 4207 matches (46 upcoming)
 Golf: PGA Tour Q-School presented by Korn Ferry (161 players, form for 56, Polymarket 0, Kalshi 161)
@@ -37,4 +42,4 @@ Weather: 13 outdoor games
 Props: games with lines {'nfl': 1, 'nba': 6, 'nhl': 17}
 Odds API: 0 credits this run; plan used 3388, remaining 16612; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 125 total
-Lab: 0 new stale-price picks, 0 graded, 24 total
+Lab: 0 new stale-price picks (no fresh Pinnacle pull this run), 0 graded, 24 total
