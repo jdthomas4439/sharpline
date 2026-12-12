@@ -10,6 +10,8 @@ ESPN nfl: saved 13 pregame lines (archive 115)
 ESPN cfb: saved 1 pregame lines (archive 396)
 ESPN ncaab: saved 91 pregame lines (archive 1881)
 NCAAB: 18770 games
+  error HTTPSConnectionPool(host='www.football-data.co.uk', port=443): Read timed out. (read timeout=40) on https://www.football-data.co.uk/mmz4281/2526/E0.csv
+  error HTTPSConnectionPool(host='www.football-data.co.uk', port=443): Read timed out. (read timeout=40) on https://www.football-data.co.uk/mmz4281/2526/SP1.csv
 Soccer ESPN fixtures: 19 added
 Soccer: 4228 matches (67 upcoming)
 Golf: PGA Tour Q-School presented by Korn Ferry (161 players, form for 56, Polymarket 0, Kalshi 161)
@@ -17,7 +19,7 @@ CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 29 games matched
 Polymarket nfl: 0 games matched
 Kalshi nhl: 22 games matched
-Polymarket nhl: 32 games matched
+Polymarket nhl: 31 games matched
 Kalshi nba: 30 games matched
 Polymarket nba: 35 games matched
 Kalshi cfb: 5 games matched
@@ -34,4 +36,4 @@ Weather: 18 outdoor games
 Props: games with lines {'nfl': 1, 'nba': 14, 'nhl': 18}
 Odds API: 0 credits this run; plan used 4154, remaining 15846; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 133 total
-Lab: 0 new stale-price picks, 0 graded, 24 total
+Lab: 0 new stale-price picks (no fresh Pinnacle pull this run), 0 graded, 24 total
