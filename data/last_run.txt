@@ -4,7 +4,7 @@ NHL: 3968 games
 MLB: 7426 games
 CFB: 3067 games
 ESPN nba: saved 8 pregame lines (archive 364)
-ESPN nhl: saved 13 pregame lines (archive 387)
+ESPN nhl: saved 15 pregame lines (archive 389)
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 13 pregame lines (archive 115)
 ESPN cfb: saved 1 pregame lines (archive 396)
@@ -34,4 +34,4 @@ Weather: 18 outdoor games
 Props: games with lines {'nfl': 1, 'nba': 22, 'nhl': 31}
 Odds API: 0 credits this run; plan used 4336, remaining 15664; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 138 total
-Lab: 0 new stale-price picks, 0 graded, 24 total
+Lab: 0 new stale-price picks (no fresh Pinnacle pull this run), 0 graded, 24 total
