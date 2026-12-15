@@ -17,7 +17,7 @@ CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 16 games matched
 Polymarket nfl: 0 games matched
 Kalshi nhl: 54 games matched
-Polymarket nhl: 27 games matched
+Polymarket nhl: 28 games matched
 Kalshi nba: 30 games matched
 Polymarket nba: 34 games matched
 Kalshi cfb: 4 games matched
@@ -31,7 +31,7 @@ Injuries nba: 97 players
 Injuries nhl: 99 players
 Injuries mlb: 149 players
 Weather: 14 outdoor games
-Props: games with lines {'nfl': 14, 'nba': 27, 'nhl': 31}
-Odds API: 0 credits this run; plan used 5657, remaining 14343; budget 18000, reserve 1500
+Props: games with lines {'nfl': 14, 'nba': 27, 'nhl': 29}
+Odds API: 30 credits this run; plan used 5687, remaining 14313; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 148 total
-Lab: 0 new stale-price picks (no fresh Pinnacle pull this run), 0 graded, 26 total
+Lab: 0 new stale-price picks, 0 graded, 26 total
