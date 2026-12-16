@@ -12,7 +12,6 @@ ESPN ncaab: saved 44 pregame lines (archive 2003)
 NCAAB: 18771 games
 Soccer ESPN fixtures: 37 added
 Soccer: 4246 matches (37 upcoming)
-  429 from https://api.elections.kalshi.com/trade-api/v2/events
 Golf: PGA Tour Q-School presented by Korn Ferry (161 players, form for 56, Polymarket 0, Kalshi 0)
 CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 17 games matched
@@ -23,8 +22,7 @@ Kalshi nba: 34 games matched
 Polymarket nba: 36 games matched
 Kalshi cfb: 4 games matched
 Polymarket cfb: 3 games matched
-  429 from https://api.elections.kalshi.com/trade-api/v2/events
-Kalshi ncaab: 184 games matched
+Kalshi ncaab: 183 games matched
 Polymarket ncaab: 0 games matched
 History: 420 games tracked
 Injuries nfl: 800 players
