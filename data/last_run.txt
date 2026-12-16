@@ -2,9 +2,10 @@ NFL: 1631 games
 NBA: 3702 games
 NHL: 3968 games
 MLB: 7426 games
+  504 from https://github.com/sportsdataverse/sportsdataverse-data/releases/download/cfb_matchup_line/cfb_matchup_line_2023.parquet
 CFB: 3067 games
 ESPN nba: saved 13 pregame lines (archive 396)
-ESPN nhl: saved 10 pregame lines (archive 417)
+ESPN nhl: saved 11 pregame lines (archive 418)
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 1 pregame lines (archive 117)
 ESPN cfb: saved 1 pregame lines (archive 436)
@@ -26,8 +27,8 @@ Kalshi ncaab: 176 games matched
 Polymarket ncaab: 0 games matched
 History: 412 games tracked
 Injuries nfl: 800 players
-Injuries nba: 101 players
-Injuries nhl: 100 players
+Injuries nba: 100 players
+Injuries nhl: 86 players
 Injuries mlb: 149 players
 Test picks: 0 new, 0 graded, 500 total
 Weather: 14 outdoor games
