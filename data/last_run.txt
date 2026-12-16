@@ -4,7 +4,7 @@ NHL: 3968 games
 MLB: 7426 games
 CFB: 3067 games
 ESPN nba: saved 13 pregame lines (archive 396)
-ESPN nhl: saved 4 pregame lines (archive 411)
+ESPN nhl: saved 10 pregame lines (archive 417)
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 1 pregame lines (archive 117)
 ESPN cfb: saved 1 pregame lines (archive 436)
@@ -27,7 +27,7 @@ Polymarket ncaab: 0 games matched
 History: 412 games tracked
 Injuries nfl: 800 players
 Injuries nba: 101 players
-Injuries nhl: 86 players
+Injuries nhl: 100 players
 Injuries mlb: 149 players
 Test picks: 0 new, 0 graded, 500 total
 Weather: 14 outdoor games
