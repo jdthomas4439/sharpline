@@ -24,14 +24,14 @@ Kalshi cfb: 4 games matched
 Polymarket cfb: 3 games matched
 Kalshi ncaab: 176 games matched
 Polymarket ncaab: 0 games matched
-History: 407 games tracked
-Test picks: 1 new, 0 graded, 498 total
+History: 412 games tracked
 Injuries nfl: 800 players
 Injuries nba: 99 players
-Injuries nhl: 100 players
+Injuries nhl: 86 players
 Injuries mlb: 149 players
+Test picks: 0 new, 0 graded, 498 total
 Weather: 14 outdoor games
 Props: games with lines {'nfl': 14, 'nba': 32, 'nhl': 24}
 Odds API: 0 credits this run; plan used 5980, remaining 14020; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 153 total
-Lab: 0 new stale-price picks (no fresh Pinnacle pull this run), 0 graded, 26 total
+Lab: 7 new picks (angle_sized, angle_top), stale-price (no fresh Pinnacle pull this run), 0 graded, 33 total
