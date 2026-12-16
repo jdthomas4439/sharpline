@@ -1248,6 +1248,71 @@ def cfb_bounce(B, existing):
                     "at": NOW.isoformat(timespec="minutes")})
     return out
 
+# NFL totals grade (Lab test from Dec 16): 11-factor model, weights fit on 2021-2025 by ridge regression and frozen.
+# Backtest on unseen seasons: A+B grades 91-66 (58.0%), +16.7u. Bet the over/under when the model's edge is 2%+ (B) or 4%+ (A), 1u flat.
+NFLT_W = {"names": ["pace_vs_total", "pace_last5_vs_total", "season_ou", "form_last5_ou", "total_size", "spread_size", "rest_sum",
+                    "division_game", "neutral", "late_season", "indoor"],
+          "mu": [0.433822, 0.469585, -0.298375, 0.117366, 0.077999, 0.751708, 1.651214, 0.353201, 0.019132, 0.510072, 0.316409],
+          "sd": [3.799338, 4.466752, 7.695048, 9.287218, 0.617261, 0.497584, 4.496477, 0.477964, 0.136988, 0.303262, 0.465075],
+          "b": [-0.764844, -0.078304, -0.110209, 0.37894, -0.491428, 0.574971, -0.64196, -0.239717, -0.239383, 0.396263, 0.355826],
+          "ym": 0.139073, "sig": 13.0694}
+def _ncdf(x): return 0.5 * (1 + math.erf(x / math.sqrt(2)))
+def nfl_total_preds(rows):
+    """Model lean in points (+ = over) for every NFL game with a total, using only games finished before its date."""
+    G = []
+    for r in rows or []:
+        s, _wk, d, t, a, h, as_, hs, sl, tot, aml, hml, div, ind, ar, hr, neu = r[:17]
+        G.append(dict(s=s, d=d, t=t or "13:00", a=a, h=h, as_=as_, hs=hs, sl=sl, tot=tot, div=div or 0, ind=ind or 0, neu=neu or 0))
+    G.sort(key=lambda g: (g["d"], g["h"]))
+    span = {}
+    for g in G:
+        lo, hi = span.get(g["s"], (g["d"], g["d"])); span[g["s"]] = (min(lo, g["d"]), max(hi, g["d"]))
+    hist, out, i = {}, {}, 0
+    W = NFLT_W
+    while i < len(G):
+        d = G[i]["d"]; j = i
+        while j < len(G) and G[j]["d"] == d: j += 1
+        for g in G[i:j]:
+            if g["tot"] is None: continue
+            s = g["s"]; tot = g["tot"]
+            hh = [x for x in hist.get(g["h"], []) if x["s"] == s]; ha = [x for x in hist.get(g["a"], []) if x["s"] == s]
+            def m(L, k, n=None):
+                L = L[-n:] if n else L
+                return sum(x[k] for x in L) / len(L) if L else 0.0
+            def pace(L, n=None): return m(L, "pts", n) if L else None
+            def rest(L): return min(14, (dt.date.fromisoformat(d) - dt.date.fromisoformat(L[-1]["d"])).days) if L else 14
+            ph, pa = pace(hh), pace(ha)
+            a0, a1 = span[s]
+            stage = (dt.date.fromisoformat(d) - dt.date.fromisoformat(a0)).days / max(1, (dt.date.fromisoformat(a1) - dt.date.fromisoformat(a0)).days)
+            f = [((ph if ph is not None else tot) + (pa if pa is not None else tot)) / 2 - tot,
+                 ((pace(hh, 5) or tot) + (pace(ha, 5) or tot)) / 2 - tot,
+                 m(hh, "ou") + m(ha, "ou"), m(hh, "ou", 5) + m(ha, "ou", 5),
+                 (tot - 44) / 7, abs(g["sl"] or 0) / 7, rest(hh) + rest(ha) - 14,
+                 g["div"], g["neu"], stage, g["ind"]]
+            out[f"nfl|{d}|{g['a']}|{g['h']}"] = (W["ym"] + sum(b * (x - mu) / sd for x, mu, sd, b in zip(f, W["mu"], W["sd"], W["b"])), g)
+        for g in G[i:j]:
+            if g["hs"] is None or g["as_"] is None: continue
+            pts = g["hs"] + g["as_"]; ou = pts - g["tot"] if g["tot"] is not None else 0
+            for team in (g["a"], g["h"]): hist.setdefault(team, []).append(dict(s=g["s"], d=d, pts=pts, ou=ou))
+        i = j
+    return out
+def nfl_total_grade(B, existing):
+    """Game-day picks: B grade = edge 2-4% over the 52.4% needed at -110, A = 4%+."""
+    out, today = [], TODAY_ET.isoformat()
+    taken = {p["key"] for p in existing if p["strat"] == "nfl_total"}
+    for key, (pred, g) in nfl_total_preds(B.get("NFLV_ROWS")).items():
+        if g["d"] != today or g["hs"] is not None or key in taken: continue
+        start = dt.datetime.fromisoformat(f"{g['d']}T{g['t']}:00").replace(tzinfo=ET)
+        if (start - NOW).total_seconds() < 1200: continue
+        edge = math.floor((_ncdf(abs(pred) / NFLT_W["sig"]) - 0.5238) * 1000) / 1000     # rounded down so the grade matches the shown edge
+        if edge < 0.02: continue
+        side = "over" if pred > 0 else "under"
+        out.append({"strat": "nfl_total", "key": key, "sport": "nfl", "mkt": "total", "side": side, "odds": -110,
+                    "line": _book_line("total", side, g["tot"]), "grade": "A" if edge >= 0.04 else "B", "edge": round(edge, 3),
+                    "why": f"Model leans {side} by {abs(pred):.1f} pts",
+                    "start": start.astimezone(dt.timezone.utc).isoformat(timespec="minutes"), "at": NOW.isoformat(timespec="minutes")})
+    return out
+
 def lab_run(MK, sched):
     L = load("lab_picks.json", None) or {"start": NOW.isoformat(timespec="minutes"), "picks": []}
     picks = L["picks"]
@@ -1328,6 +1393,8 @@ def lab_run(MK, sched):
     if LAB_B.get("B") is not None:
         try: new += cfb_bounce(LAB_B["B"], picks + new)
         except Exception: log(f"lab bounce-back failed:\n{traceback.format_exc()}")
+        try: new += nfl_total_grade(LAB_B["B"], picks + new)
+        except Exception: log(f"lab NFL totals grade failed:\n{traceback.format_exc()}")
     for p in new:
         t = injury_tag(p["sport"], p["key"])
         if t is not None: p["inj"] = t
