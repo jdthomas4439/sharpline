@@ -340,6 +340,21 @@ def injuries(sport, name_to_ab):
     log(f"Injuries {sport}: {sum(len(v) for v in out.values())} players")
     return out
 
+# Tag-and-track: every new pick records who was Out / Doubtful / Questionable on each team when it was made. Data only.
+INJ = {}
+INJ_STATUSES = ("out", "doubtful", "questionable", "day-to-day", "injured reserve", "suspension")
+def injury_tag(sp, key):
+    if sp not in INJ: return None
+    _, _, a, h = key.split("|")
+    pick = lambda ab: [[x["n"], x.get("p", ""), x["s"]] for x in INJ[sp].get(ab, []) if (x.get("s") or "").lower().startswith(INJ_STATUSES)]
+    return {"a": pick(a), "h": pick(h), "at": NOW.isoformat(timespec="minutes")}
+def player_injury(sp, name):
+    nm = _pname(name)
+    for lst in (INJ.get(sp) or {}).values():
+        for x in lst:
+            if _pname(x["n"]) == nm: return x["s"]
+    return None
+
 # ---------------------------------------------------------------- weather (Open-Meteo, outdoor football)
 NFL_OUTDOOR = {"BAL":(39.278,-76.623),"BUF":(42.774,-78.787),"CAR":(35.226,-80.853),"CHI":(41.862,-87.617),"CIN":(39.095,-84.516),
   "CLE":(41.506,-81.699),"DEN":(39.744,-105.020),"GB":(44.501,-88.062),"JAX":(30.324,-81.637),"KC":(39.049,-94.484),"MIA":(25.958,-80.239),
@@ -637,6 +652,7 @@ def prop_picks_run():
                 if c["player"] in players or per_game.get(c["eid"], 0) >= 2: continue
                 c["day"] = today; new.append(c); players.add(c["player"]); per_game[c["eid"]] = per_game.get(c["eid"], 0) + 1
                 if len(new) >= PROP_PICKS_PER_DAY: break
+    for p in new: p["inj_status"] = player_injury(p["sport"], p["player"]) or "not listed"
     picks.extend(new)
     # 2. closing price from the pre-game pull, then grade from the box score
     boxes, graded = {}, 0
@@ -706,15 +722,52 @@ def candidates(sport, games, names):
                             ta=team_tokens(g["a"], names.get(g["a"])), th=team_tokens(g["h"], names.get(g["h"]))))
     return out
 
-def pick_game(cands, date, strs):
-    best = None
+GENERIC = {"state", "tech", "university", "college", "city", "saint", "st", "st.", "the"}
+def _abbr_eq(a, b):
+    """'w carolina' == 'western carolina', 'kansas st' == 'kansas state'."""
+    wa, wb = a.replace(".", "").split(), b.replace(".", "").split()
+    if len(wa) != len(wb): return False
+    ok = lambda p, q: p == q or (len(p) == 1 and q.startswith(p)) or ({p, q} == {"st", "state"})
+    return all(ok(p, q) or ok(q, p) for p, q in zip(wa, wb))
+
+def _fit(x, toks, ab=""):
+    """How specifically a name fits a team (higher = more specific). Generic words ("State") never count alone; only the
+    team's code or full name may match inside a longer word ("conn" in "UConn"), so "South" doesn't fit "Southern"."""
+    x = (x or "").strip().lower()
+    if not x: return 0
+    if x in toks: return 300
+    full = max(toks, key=len); words = x.split()
+    for s_ in ([x, " ".join(words[:-1])] if len(words) >= 2 else [x]):
+        if s_ == full: return 250
+        if _abbr_eq(s_, full): return 240
+    fw = full.split()
+    if len(words) >= 2 and len(fw) >= 2 and words[-1] == fw[-1] and words[-1] not in GENERIC: return 200
+    best = 0
+    for t in toks:
+        if not t or t in GENERIC or len(t) < 4: continue
+        if re.search(r"(?<![a-z0-9])" + re.escape(t) + r"(?![a-z0-9])", x): best = max(best, len(t))
+        elif t in (ab.lower(), full) and t in x: best = max(best, len(t))
+    return best
+
+def side_of(strs, c, with_fit=False):
+    """Which team of game c these names point to: "a", "h" or None (a tie counts for neither)."""
+    fa = max((_fit(x, c["ta"], c.get("a", "")) for x in strs), default=0); fh = max((_fit(x, c["th"], c.get("h", "")) for x in strs), default=0)
+    side = "a" if fa > fh else "h" if fh > fa else None
+    return (side, max(fa, fh)) if with_fit else side
+
+def pick_game(cands, date, groups):
+    """groups: one list of names per team. A game matches only if one group points to its away team and another to its
+    home team. Same-day games first, then the closest fit; an exact tie matches nothing rather than guessing."""
+    best, tie = None, False
     for c in cands:
         if date and abs((dt.date.fromisoformat(c["date"]) - dt.date.fromisoformat(date)).days) > 1: continue
-        ma = any(same_team(x, c["ta"]) for x in strs); mh = any(same_team(x, c["th"]) for x in strs)
-        if ma and mh:
-            score = 0 if c["date"] == date else 1
-            if best is None or score < best[0]: best = (score, c)
-    return best[1] if best else None
+        res = [side_of(g, c, True) for g in groups]
+        fa = max((f for s_, f in res if s_ == "a"), default=None); fh = max((f for s_, f in res if s_ == "h"), default=None)
+        if fa is None or fh is None: continue
+        score = (0 if c["date"] == date else 1, -(fa + fh))
+        if best is None or score < best[0]: best, tie = (score, c), False
+        elif score == best[0]: tie = True
+    return best[1] if best and not tie else None
 
 def kalshi(sport, cands):
     out = {}
@@ -729,14 +782,13 @@ def kalshi(sport, cands):
             mk = ev.get("markets") or []
             m_ = re.search(r"-(\d{2})([A-Z]{3})(\d{2})", ev.get("event_ticker", ""))
             date = f"20{m_.group(1)}-{MONTHS.get(m_.group(2),1):02d}-{m_.group(3)}" if m_ else None
-            strs = []
-            for m in mk: strs += [m.get("ticker", "").rsplit("-", 1)[-1], m.get("yes_sub_title") or ""]
-            g = pick_game(cands, date, strs)
+            groups = [[m.get("ticker", "").rsplit("-", 1)[-1], m.get("yes_sub_title") or ""] for m in mk]
+            g = pick_game(cands, date, groups)
             if not g: continue
             rec = {"vol": 0}
             for m in mk:
                 code, sub = m.get("ticker", "").rsplit("-", 1)[-1], m.get("yes_sub_title") or ""
-                side = "a" if (same_team(code, g["ta"]) or same_team(sub, g["ta"])) else "h" if (same_team(code, g["th"]) or same_team(sub, g["th"])) else None
+                side = side_of([code, sub], g)
                 if not side: continue
                 f = lambda k: float(m.get(k) or 0)
                 bid, ask, last = f("yes_bid_dollars"), f("yes_ask_dollars"), f("last_price_dollars")
@@ -773,14 +825,14 @@ def polymarket(sport, cands):
                     if re.search(r"spread|o/u|total|1st|first half|half|quarter|period|inning|\(-|\(\+", q, re.I): continue
                     when = m.get("gameStartTime") or ev.get("startDate") or m.get("endDate")
                     date = et(when)[0] if when else None
-                    g = pick_game(cands, date, outs)
+                    g = pick_game(cands, date, [[o] for o in outs])
                     if not g: continue
                     rec = {"vol": int(float(m.get("volume") or 0)), "slug": ev.get("slug")}
                     if rec["vol"] <= 0: continue   # placeholder market with no trading yet
                     ba, bb = m.get("bestAsk"), m.get("bestBid")          # quoted for the first outcome
                     asks = [float(ba) if ba not in (None, "") else None, (1 - float(bb)) if bb not in (None, "") else None]
                     for i, (o, p) in enumerate(zip(outs, prices)):
-                        side = "a" if same_team(o, g["ta"]) else "h" if same_team(o, g["th"]) else None
+                        side = side_of([o], g)
                         if not side: continue
                         rec[side] = p
                         if asks[i] is not None and 0 < asks[i] < 1: rec[side + "ask"] = round(asks[i], 3)
@@ -940,6 +992,9 @@ def make_and_grade_picks(all_lines, MK, hist, B=None):
     new = kept
     if blocked: log(f"Test picks: {blocked} dropped for betting against an existing pick on the same game")
     if dup: log(f"Test picks: {dup} dropped, game already picked by another strategy")
+    for p in new:
+        t = injury_tag(p["sport"], p["key"])
+        if t is not None: p["inj"] = t
     P["picks"].extend(new)
     # grade anything finished
     graded = 0
@@ -1170,6 +1225,29 @@ def _kalshi_odds(ask):
     d = 1 / cost
     return round((d - 1) * 100) if d >= 2 else round(-100 / (d - 1))
 
+LAB_ANGLE_FROM = "2026-12-16"; ANGLE_LOW, ANGLE_TOP = 1.39, 1.75
+BOUNCE_LOSS = 28
+def cfb_bounce(B, existing):
+    games = _rows_as_dicts("cfb", B.get("CFB_ROWS"))
+    last, out, today = {}, [], TODAY_ET.isoformat()
+    taken = {p["key"] for p in existing if p["strat"] == "bounce"}
+    for g in sorted(games, key=lambda g: g["date"]):
+        if g["played"]:
+            last[g["a"]] = (g["season"], g["as_"] - g["hs"]); last[g["h"]] = (g["season"], g["hs"] - g["as_"]); continue
+        if g["date"] != today or g["sl"] is None: continue
+        key = f"cfb|{g['date']}|{g['a']}|{g['h']}"
+        start = dt.datetime.fromisoformat(f"{g['date']}T{g['time']}:00").replace(tzinfo=ET)
+        if key in taken or (start - NOW).total_seconds() < 1200: continue
+        hit = [side for team, side in ((g["a"], "away"), (g["h"], "home"))
+               if last.get(team) and last[team][0] == g["season"] and last[team][1] <= -BOUNCE_LOSS]
+        if len(hit) != 1: continue                       # both teams got blown out: no pick
+        side = hit[0]; team = g["a"] if side == "away" else g["h"]
+        out.append({"strat": "bounce", "key": key, "sport": "cfb", "mkt": "spread", "side": side, "odds": -110,
+                    "line": _book_line("spread", side, -g["sl"] if side == "home" else g["sl"]),
+                    "why": f"{team} lost its last game by {-last[team][1]}", "start": start.astimezone(dt.timezone.utc).isoformat(timespec="minutes"),
+                    "at": NOW.isoformat(timespec="minutes")})
+    return out
+
 def lab_run(MK, sched):
     L = load("lab_picks.json", None) or {"start": NOW.isoformat(timespec="minutes"), "picks": []}
     picks = L["picks"]
@@ -1185,11 +1263,11 @@ def lab_run(MK, sched):
             for e in allodds.get(sp) or []:
                 st = dt.datetime.fromisoformat(e["commence_time"].replace("Z", "+00:00"))
                 mins = (st - NOW).total_seconds() / 60
-                g = pick_game(cands, st.astimezone(ET).date().isoformat(), [e["away_team"], e["home_team"]])
+                g = pick_game(cands, st.astimezone(ET).date().isoformat(), [[e["away_team"]], [e["home_team"]]])
                 if not g: continue
                 key = f"{sp}|{g['date']}|{g['a']}|{g['h']}"
-                name_of = {"away": e["away_team"] if same_team(e["away_team"], g["ta"]) else e["home_team"],
-                           "home": e["home_team"] if same_team(e["home_team"], g["th"]) else e["away_team"]}
+                flip = side_of([e["away_team"]], g) == "h"            # neutral site listed the other way round
+                name_of = {"away": e["home_team"] if flip else e["away_team"], "home": e["away_team"] if flip else e["home_team"]}
                 bms = e.get("bookmakers") or []
                 # closing value for open picks on this game: Pinnacle's fair price now (the last pull before start is the close)
                 for p in picks:
@@ -1235,6 +1313,24 @@ def lab_run(MK, sched):
                                 "odds": x["odds"], "outlet": x["outlet"], **({"ask": x["ask"]} if "ask" in x else {}),
                                 "fair": round(x["fair"], 3), "edge": round(ev, 3), "start": e["commence_time"].replace("Z", "+00:00")[:16] + "+00:00",
                                 "at": NOW.isoformat(timespec="minutes")})
+    # Lab tests added Dec 16 (rules fixed from the Oct 21-Dec 15 data; tested from here on):
+    # Top-rank angles: main angle picks with rank 1.75+ (the top third so far), 1 unit.
+    # Rank-sized angles: every main angle pick, 0.5u below rank 1.39, 1u to 1.75, 2u at 1.75+.
+    have = {(p["strat"], p["key"], p["mkt"]) for p in picks + new}
+    for q in (load("picks.json", None) or {}).get("picks", []):
+        if q["strat"] != "angle" or q.get("rank") is None or q.get("result") is not None or q["at"] < LAB_ANGLE_FROM: continue
+        base = {k: q[k] for k in ("key", "sport", "mkt", "side", "odds", "line", "why", "rank", "start", "at") if k in q}
+        if q["rank"] >= ANGLE_TOP and ("angle_top", q["key"], q["mkt"]) not in have:
+            new.append(dict(base, strat="angle_top", stake=1.0))
+        if ("angle_sized", q["key"], q["mkt"]) not in have:
+            new.append(dict(base, strat="angle_sized", stake=0.5 if q["rank"] < ANGLE_LOW else 1.0 if q["rank"] < ANGLE_TOP else 2.0))
+    # College football bounce-back: a team that lost its last game this season by 28+ points, against the spread.
+    if LAB_B.get("B") is not None:
+        try: new += cfb_bounce(LAB_B["B"], picks + new)
+        except Exception: log(f"lab bounce-back failed:\n{traceback.format_exc()}")
+    for p in new:
+        t = injury_tag(p["sport"], p["key"])
+        if t is not None: p["inj"] = t
     picks.extend(new)
     graded = 0
     for p in picks:
@@ -1243,16 +1339,17 @@ def lab_run(MK, sched):
         if not f: continue
         a, h = f
         if p["mkt"] == "ml":
-            mg = h - a if p["side"] == "home" else a - h; res = "push" if mg == 0 else "win" if mg > 0 else "loss"
+            mg = h - a if p["side"] == "home" else a - h
+            res = ("loss" if p["sport"] == "soccer" else "push") if mg == 0 else "win" if mg > 0 else "loss"   # soccer: a draw loses a win bet
         elif p["mkt"] == "spread":
             mg = (h - a if p["side"] == "home" else a - h) + p["line"]; res = "push" if mg == 0 else "win" if mg > 0 else "loss"
         else:
             t = a + h; res = "push" if t == p["line"] else "win" if (t > p["line"]) == (p["side"] == "over") else "loss"
         p["result"], p["score"] = res, f"{a}-{h}"
-        p["units"] = round(_dec(p["odds"]) - 1, 3) if res == "win" else -1.0 if res == "loss" else 0.0
+        p["units"] = round((_dec(p["odds"]) - 1) * p.get("stake", 1.0), 3) if res == "win" else -p.get("stake", 1.0) if res == "loss" else 0.0
         graded += 1
     save("lab_picks.json", L)
-    log(f"Lab: {len(new)} new stale-price picks{'' if fresh else ' (no fresh Pinnacle pull this run)'}, {graded} graded, {len(picks)} total")
+    log(f"Lab: {len(new)} new picks ({', '.join(sorted(set(p['strat'] for p in new))) or 'none'}), stale-price{'' if fresh else ' (no fresh Pinnacle pull this run)'}, {graded} graded, {len(picks)} total")
     return L
 
 def final_score(B, key):
@@ -1710,14 +1807,15 @@ def main():
             s = snaps.setdefault(f"{sp}|{r['date']}|{r['a']}|{r['h']}", {})
             s["k"] = mid((r.get("k") or {}).get("h")); s["p"] = (r.get("p") or {}).get("h")
     B["HISTORY"] = step("history", lambda: update_history(snaps)) or load("history.json", {})
+    nfl_names = {}
+    B["INJURIES"] = {sp: step(f"injuries {sp}", lambda sp=sp: injuries(sp, nfl_names)) or (old.get("INJURIES") or {}).get(sp, {})
+                     for sp in ("nfl", "nba", "nhl", "mlb")}
+    INJ.clear(); INJ.update(B["INJURIES"])                 # injury report at pick time, for tagging picks
     B["PICKS"] = step("picks", lambda: make_and_grade_picks(all_lines, MK, B["HISTORY"], B)) or load("picks.json", None)
     if SAMPLES: save("espn_odds_sample.json", SAMPLES)
     cut = (TODAY_ET - dt.timedelta(days=14)).isoformat()
     save("finals.json", {k: v for k, v in FINALS.items() if k.split("|")[1] >= cut})
 
-    nfl_names = {}
-    B["INJURIES"] = {sp: step(f"injuries {sp}", lambda sp=sp: injuries(sp, nfl_names)) or (old.get("INJURIES") or {}).get(sp, {})
-                     for sp in ("nfl", "nba", "nhl", "mlb")}
     wx_new = step("weather", lambda: weather(B["NFLV_ROWS"])) or {}
     wx_old = {k: v for k, v in (old.get("WEATHER") or {}).items() if k.split("|")[1] >= TODAY_ET.isoformat()}
     B["WEATHER"] = {**wx_old, **wx_new}                      # keep earlier forecasts when a run's lookups fail
