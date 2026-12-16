@@ -281,6 +281,8 @@ table.tt{border-collapse:collapse;width:100%;min-width:420px;font-size:14px}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--s-stale:#FB9A5B;--s-stale-bg:#3A2010}}
 :root[data-theme="dark"]{--s-stale:#FB9A5B;--s-stale-bg:#3A2010}
 .stag.s-stale{color:var(--s-stale);background:var(--s-stale-bg)}
+.stag.s-angle_top,.stag.s-angle_sized{color:var(--s-angle);background:var(--s-angle-bg)}.sdot.s-angle_top,.sdot.s-angle_sized{background:var(--s-angle)}
+.stag.s-bounce{color:var(--s-dog);background:var(--s-dog-bg)}.sdot.s-bounce{background:var(--s-dog)}
 .seg{display:flex;gap:6px;margin:6px 0 4px}.seg .chip.on{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
 .tt td.sub{padding-left:18px;color:var(--muted)}
 .bact{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
@@ -2122,8 +2124,8 @@ function updateMoveBadge(){
 
 
 /* ---------- System test: paper-traded picks made by the backend, graded after each game ---------- */
-const STRAT_LABEL = { gap:"Market gap", steam:"Late line move", angle:"Situational angle", dog:"Underdog of the day", stale:"Sharp money follow" };
-const STRAT_TAG = { gap:"Gap", steam:"Late move", angle:"Angle", dog:"Underdog", stale:"Sharp $" };
+const STRAT_LABEL = { gap:"Market gap", steam:"Late line move", angle:"Situational angle", dog:"Underdog of the day", stale:"Sharp money follow", angle_top:"Top-rank angles", angle_sized:"Rank-sized angles", bounce:"College football bounce-back" };
+const STRAT_TAG = { gap:"Gap", steam:"Late move", angle:"Angle", dog:"Underdog", stale:"Sharp $", angle_top:"Top angle", angle_sized:"Sized angle", bounce:"Bounce-back" };
 const STEAM_LATE_MIN = 120;   // late line moves are logged in the last 2 hours before start (picks logged earlier used the old 3-hour rule)
 const pickLead = p => (new Date(p.start.replace(/Z$/, "+00:00")) - new Date(p.at)) / 60000;
 const oldSteam = p => p.strat === "steam" && p.rule !== "2h";   // didn’t pass the 2-hour rule (old 3-hour picks): kept in the data file, not shown
@@ -2150,6 +2152,13 @@ function tallyOf(list){
   const c = list.map(pickCLV).filter(x => x && x.pts != null);
   return { n:list.length, open:list.length - g.length, w, l, ps, u, roi:g.length ? u / g.length : null, clv:c.length ? c.reduce((a,x) => a + x.pts, 0)/c.length : null, beat:c.filter(x => x.pts > 0).length, nc:c.length };
 }
+function injLine(p, nm, a, h){           // tag-and-track: who was Out / Doubtful when the pick was made (data only)
+  if (!p.inj) return "";
+  const side = (ab, L) => { const o = (L || []).filter(x => /^(out|doubtful|injured reserve|suspension)/i.test(x[2]));
+    return o.length ? `${nm(ab)} ${o.length} out (${o.slice(0, 3).map(x => x[0] + (x[1] ? " " + x[1] : "") + (/^doubt/i.test(x[2]) ? " doubtful" : "")).join(", ")}${o.length > 3 ? ", …" : ""})` : ""; };
+  const t = [side(a, p.inj.a), side(h, p.inj.h)].filter(Boolean);
+  return t.length ? `. Injury report at pick: ${t.join("; ")}` : ". Injury report at pick: no one out";
+}
 function pickListHTML(all, open, moreId){
   const u = x => (x >= 0 ? "+" : "−") + Math.abs(x).toFixed(2) + "u", gd = p => p.key.split("|")[1];
   const days = {}; all.forEach(p => (days[gd(p)] = days[gd(p)] || []).push(p));
@@ -2160,8 +2169,8 @@ function pickListHTML(all, open, moreId){
   const why = p => p.strat === "stale" ? `: ${p.outlet === "Kalshi" ? "Kalshi at " + Math.round(p.ask * 100) + "¢ (fee included)" : "Hard Rock"} vs Pinnacle’s fair ${Math.round(p.fair * 100)}% (${pct(p.edge)} edge)`
     : p.edge != null ? " (" + pct(p.edge) + " edge)" : p.move != null ? " (moved " + fmtPt(p.move) + ", logged " + (m => m >= 60 ? Math.floor(m/60) + " h " + (m%60 ? Math.round(m%60) + " m " : "") : Math.round(m) + " m ")(pickLead(p)) + "before start)" : p.why ? ": " + p.why : "";
   return `<div class="bets">${showDays.map(d => dayHead(d) + [...days[d]].sort((x, y) => (x.start || "").localeCompare(y.start || "")).map(p => { const c = pickCLV(p), [sp, , a, h] = p.key.split("|"), R = RES[sp], nm = ab => R ? R.name(ab) : ab;
-      return `<div class="bet ${p.result || "open"}"><div class="btop"><span class="bst">${p.result ? (p.result === "win" ? "Won" : p.result === "loss" ? "Lost" : p.result === "void" ? "Void" : "Push") : "Open"}</span><span class="stag s-${p.strat}">${STRAT_TAG[p.strat] || p.strat}</span><b>${pickText(p)}</b><span class="o">${p.result && p.result !== "void" ? (p.units >= 0 ? "+" : "") + p.units.toFixed(2) + "u" : p.result === "void" ? "—" : fmt(p.odds)}</span></div>
-      <small>${nm(a)} at ${nm(h)}, ${SPORT_LABEL[sp] || sp}, ${STRAT_LABEL[p.strat]}${why(p)}${p.result && p.score ? ", final " + p.score : ""}${p.note ? ". " + p.note.charAt(0).toUpperCase() + p.note.slice(1) : ""}${c ? `, <span class="${(c.pts ?? c.pct) > 0 ? "good" : (c.pts ?? c.pct) < 0 ? "bad" : ""}">${c.pts != null ? fmtPt(c.pts) + " pts" : pct(c.pct)} vs close</span>` : ""}</small></div>`; }).join("")).join("")}</div>
+      return `<div class="bet ${p.result || "open"}"><div class="btop"><span class="bst">${p.result ? (p.result === "win" ? "Won" : p.result === "loss" ? "Lost" : p.result === "void" ? "Void" : "Push") : "Open"}</span><span class="stag s-${p.strat}">${STRAT_TAG[p.strat] || p.strat}${p.stake && p.stake !== 1 ? " · " + p.stake + "u" : ""}</span><b>${pickText(p)}</b><span class="o">${p.result && p.result !== "void" ? (p.units >= 0 ? "+" : "") + p.units.toFixed(2) + "u" : p.result === "void" ? "—" : fmt(p.odds)}</span></div>
+      <small>${nm(a)} at ${nm(h)}, ${SPORT_LABEL[sp] || sp}, ${STRAT_LABEL[p.strat]}${why(p)}${p.result && p.score ? ", final " + p.score : ""}${p.note ? ". " + p.note.charAt(0).toUpperCase() + p.note.slice(1) : ""}${injLine(p, nm, a, h)}${c ? `, <span class="${(c.pts ?? c.pct) > 0 ? "good" : (c.pts ?? c.pct) < 0 ? "bad" : ""}">${c.pts != null ? fmtPt(c.pts) + " pts" : pct(c.pct)} vs close</span>` : ""}</small></div>`; }).join("")).join("")}</div>
     ${dayKeys.length > 2 ? `<p><button class="chip" id="${moreId}">${open ? "Show fewer" : "Show all " + all.length + " picks (" + dayKeys.length + " days)"}</button></p>` : ""}`;
 }
 
@@ -2176,10 +2185,16 @@ function labHTML(){
   return `${updLine(tRun(), "Lab picks and grades")}
     <p class="note">New ideas are tested here so they don’t drag on the main record. Same rules: 1 unit per pick, picked before the game, graded after the final. A strategy moves to the main record once it proves itself (about 100 picks and beating the closing price), and a losing one is retired here.</p>
     <div class="board-wrap" style="margin-bottom:10px"><table class="tt"><thead><tr><th></th><th>W–L</th><th>Units</th><th>Open</th></tr></thead><tbody>
+      ${row("angle_top", lab.filter(p => p.strat === "angle_top"), "Testing since Dec 16")}
+      ${row("angle_sized", lab.filter(p => p.strat === "angle_sized"), "Testing since Dec 16")}
+      ${row("bounce", lab.filter(p => p.strat === "bounce"), "Testing since Dec 16")}
       ${row("stale", lab.filter(p => p.strat === "stale"), "Testing since Nov 11")}
       ${row("steam", steam, "Retired Nov 11")}
     </tbody></table></div>
     <p class="note"><span class="sdot s-stale"></span><b>Sharp money follow</b>: right after each odds pull (every 3 hours), the system compares the prices you can take, Hard Rock and Kalshi (with its fee), to Pinnacle’s no-vig fair price. If one beats it by 3% or more, that’s a pick: one per game, 20 minutes to 12 hours before start. Pinnacle’s last price before the game is the close, so “vs close” shows whether the price really was ahead. Expect few picks: Hard Rock only posts NFL lines and Kalshi’s fee eats most small gaps.</p>
+    <p class="note"><span class="sdot s-angle_top"></span><b>Top-rank angles</b>: only the main record's angle picks ranked 1.75 or higher (the strongest third so far), 1 unit each. Oct 21–Dec 15 those went 54–39 (+6.3u) while the rest lost; this checks whether that holds on new games.</p>
+    <p class="note"><span class="sdot s-angle_sized"></span><b>Rank-sized angles</b>: every main angle pick, sized by rank: 0.5 unit below 1.39, 1 unit up to 1.75, 2 units at 1.75 and up. The stake shows on each card.</p>
+    <p class="note"><span class="sdot s-bounce"></span><b>College football bounce-back</b>: a team that lost its last game this season by 28+ points, against the spread (the market tends to overreact to blowouts). Backtest: 2023–24 went 139–118 (54.1%), and 2025–26, kept aside as a test, went 151–125 (54.7%). Few games are left this season, so most picks will come next fall.</p>
     <p class="note"><span class="sdot s-steam"></span><b>Late line move</b> (retired): followed a big DraftKings move in the last 3 hours, logged inside 2 hours of start. It bought the number after it moved and rarely beat the close.${n ? ` ${n} older picks made under the first 3-hour rule aren’t counted.` : ""}</p>
     ${lab.length + steam.length ? pickListHTML([...lab, ...steam], labOpen, "labMore") : ""}`;
 }
