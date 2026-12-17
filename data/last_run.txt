@@ -10,6 +10,7 @@ ESPN nfl: saved 1 pregame lines (archive 117)
 ESPN cfb: saved 3 pregame lines (archive 436)
 ESPN ncaab: saved 14 pregame lines (archive 2017)
 NCAAB: 18771 games
+  error ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')) on https://www.football-data.co.uk/mmz4281/2526/E0.csv
 Soccer ESPN fixtures: 37 added
 Soccer: 4246 matches (37 upcoming)
 Golf: PGA Tour Q-School presented by Korn Ferry (161 players, form for 56, Polymarket 0, Kalshi 0)
@@ -29,7 +30,6 @@ Injuries nfl: 800 players
 Injuries nba: 102 players
 Injuries nhl: 91 players
 Injuries mlb: 149 players
-Grade check: every finished pick is graded
 Test picks: 0 new, 0 graded, 502 total
 Weather: 15 outdoor games
 Props: games with lines {'nfl': 1, 'nba': 26, 'nhl': 20}
