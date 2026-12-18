@@ -6,32 +6,32 @@ CFB: 3067 games
 ESPN nba: saved 12 pregame lines (archive 411)
 ESPN nhl: saved 8 pregame lines (archive 427)
 ESPN mlb: saved 0 pregame lines (archive 6)
-ESPN nfl: saved 0 pregame lines (archive 117)
-ESPN cfb: saved 3 pregame lines (archive 436)
+ESPN nfl: saved 2 pregame lines (archive 119)
+ESPN cfb: saved 6 pregame lines (archive 436)
 ESPN ncaab: saved 32 pregame lines (archive 2049)
 NCAAB: 18771 games
 Soccer ESPN fixtures: 37 added
 Soccer: 4246 matches (37 upcoming)
 Golf: PGA Tour Q-School presented by Korn Ferry (161 players, form for 56, Polymarket 0, Kalshi 0)
 CFB rankings: Playoff Committee Rankings (25 teams)
-Kalshi nfl: 19 games matched
+Kalshi nfl: 21 games matched
 Polymarket nfl: 0 games matched
-Kalshi nhl: 43 games matched
+Kalshi nhl: 42 games matched
 Polymarket nhl: 24 games matched
 Kalshi nba: 37 games matched
 Polymarket nba: 36 games matched
 Kalshi cfb: 4 games matched
 Polymarket cfb: 4 games matched
-Kalshi ncaab: 204 games matched
+Kalshi ncaab: 203 games matched
 Polymarket ncaab: 0 games matched
-History: 491 games tracked
+History: 438 games tracked
 Injuries nfl: 800 players
 Injuries nba: 110 players
-Injuries nhl: 105 players
+Injuries nhl: 91 players
 Injuries mlb: 149 players
-Test picks: 0 new, 1 graded, 504 total
-Weather: 15 outdoor games
+Test picks: 5 new, 0 graded, 509 total
+Weather: 18 outdoor games
 Props: games with lines {'nfl': 1, 'nba': 18, 'nhl': 23}
 Odds API: 0 credits this run; plan used 6566, remaining 13434; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 158 total
-Lab: 0 new picks (none), stale-price (no fresh Pinnacle pull this run), 2 graded, 39 total
+Lab: 7 new picks (angle_sized, angle_top), stale-price (no fresh Pinnacle pull this run), 0 graded, 46 total
