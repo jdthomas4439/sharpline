@@ -8,8 +8,9 @@ ESPN nhl: saved 16 pregame lines (archive 436)
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 2 pregame lines (archive 119)
 ESPN cfb: saved 4 pregame lines (archive 436)
-ESPN ncaab: saved 34 pregame lines (archive 2053)
+ESPN ncaab: saved 35 pregame lines (archive 2054)
 NCAAB: 18771 games
+  error ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')) on https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard
 Soccer ESPN fixtures: 0 added
 Soccer: 4248 matches (39 upcoming)
 Golf: PGA Tour Q-School presented by Korn Ferry (161 players, form for 56, Polymarket 0, Kalshi 0)
@@ -18,13 +19,13 @@ Kalshi nfl: 21 games matched
 Polymarket nfl: 0 games matched
 Kalshi nhl: 42 games matched
 Polymarket nhl: 24 games matched
-Kalshi nba: 37 games matched
+Kalshi nba: 38 games matched
 Polymarket nba: 40 games matched
 Kalshi cfb: 4 games matched
 Polymarket cfb: 4 games matched
-Kalshi ncaab: 217 games matched
+Kalshi ncaab: 223 games matched
 Polymarket ncaab: 0 games matched
-History: 454 games tracked
+History: 460 games tracked
 Injuries nfl: 800 players
 Injuries nba: 112 players
 Injuries nhl: 105 players
