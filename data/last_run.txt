@@ -8,7 +8,7 @@ ESPN nhl: saved 16 pregame lines (archive 445)
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 14 pregame lines (archive 131)
 ESPN cfb: saved 2 pregame lines (archive 436)
-ESPN ncaab: saved 71 pregame lines (archive 2134)
+ESPN ncaab: saved 70 pregame lines (archive 2134)
 NCAAB: 18771 games
 Soccer ESPN fixtures: 6 added
 Soccer: 4254 matches (45 upcoming)
@@ -32,6 +32,6 @@ Injuries mlb: 149 players
 Test picks: 0 new, 0 graded, 520 total
 Weather: 17 outdoor games
 Props: games with lines {'nfl': 3, 'nba': 32, 'nhl': 29}
-Odds API: 0 credits this run; plan used 7225, remaining 12775; budget 18000, reserve 1500
+Odds API: 5 credits this run; plan used 7230, remaining 12770; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 163 total
-Lab: 0 new picks (none), stale-price, 0 graded, 55 total
+Lab: 0 new picks (none), stale-price (no fresh Pinnacle pull this run), 0 graded, 55 total
