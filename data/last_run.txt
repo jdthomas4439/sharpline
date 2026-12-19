@@ -4,11 +4,11 @@ NHL: 3968 games
 MLB: 7426 games
 CFB: 3068 games
 ESPN nba: saved 4 pregame lines (archive 415)
-ESPN nhl: saved 18 pregame lines (archive 445)
+ESPN nhl: saved 17 pregame lines (archive 445)
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 14 pregame lines (archive 131)
-ESPN cfb: saved 3 pregame lines (archive 436)
-ESPN ncaab: saved 83 pregame lines (archive 2134)
+ESPN cfb: saved 2 pregame lines (archive 436)
+ESPN ncaab: saved 78 pregame lines (archive 2134)
 NCAAB: 18771 games
 Soccer ESPN fixtures: 6 added
 Soccer: 4254 matches (45 upcoming)
