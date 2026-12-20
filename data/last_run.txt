@@ -3,12 +3,12 @@ NBA: 3702 games
 NHL: 3968 games
 MLB: 7426 games
 CFB: 3071 games
-ESPN nba: saved 7 pregame lines (archive 425)
-ESPN nhl: saved 10 pregame lines (archive 450)
+ESPN nba: saved 5 pregame lines (archive 425)
+ESPN nhl: saved 9 pregame lines (archive 450)
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 2 pregame lines (archive 132)
 ESPN cfb: saved 2 pregame lines (archive 436)
-ESPN ncaab: saved 32 pregame lines (archive 2195)
+ESPN ncaab: saved 30 pregame lines (archive 2195)
 NCAAB: 18771 games
 Soccer ESPN fixtures: 9 added
 Soccer: 4257 matches (48 upcoming)
@@ -16,20 +16,23 @@ Golf: PGA Tour Q-School presented by Korn Ferry (161 players, form for 56, Polym
 CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 21 games matched
 Polymarket nfl: 0 games matched
-Kalshi nhl: 35 games matched
+Kalshi nhl: 37 games matched
 Polymarket nhl: 21 games matched
-Kalshi nba: 37 games matched
+Kalshi nba: 35 games matched
 Polymarket nba: 44 games matched
-Kalshi ncaab: 159 games matched
+Kalshi ncaab: 155 games matched
 Polymarket ncaab: 0 games matched
-History: 488 games tracked
+History: 490 games tracked
 Injuries nfl: 800 players
-Injuries nba: 115 players
-Injuries nhl: 106 players
+Injuries nba: 116 players
+Injuries nhl: 93 players
 Injuries mlb: 148 players
-Test picks: 0 new, 1 graded, 528 total
-Weather: 10 outdoor games
+Test picks: 0 new, 0 graded, 528 total
+  429 from https://api.open-meteo.com/v1/forecast
+  429 from https://api.open-meteo.com/v1/forecast
+Weather: batch 1 failed
+Weather: 0 outdoor games
 Props: games with lines {'nfl': 15, 'nba': 29, 'nhl': 34}
-Odds API: 0 credits this run; plan used 7853, remaining 12147; budget 18000, reserve 1500
+Odds API: 21 credits this run; plan used 7874, remaining 12126; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 165 total
-Lab: 0 new picks (none), stale-price (no fresh Pinnacle pull this run), 2 graded, 64 total
+Lab: 0 new picks (none), stale-price (no fresh Pinnacle pull this run), 0 graded, 64 total
