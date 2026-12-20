@@ -12,17 +12,38 @@ ESPN ncaab: saved 33 pregame lines (archive 2170)
 NCAAB: 18771 games
 Soccer ESPN fixtures: 9 added
 Soccer: 4257 matches (48 upcoming)
+  403 from https://gamma-api.polymarket.com/events
+  403 from https://gamma-api.polymarket.com/events
+  403 from https://gamma-api.polymarket.com/events
+  403 from https://api.elections.kalshi.com/trade-api/v2/events
+  403 from https://api.elections.kalshi.com/trade-api/v2/events
+  403 from https://api.elections.kalshi.com/trade-api/v2/events
 Golf: PGA Tour Q-School presented by Korn Ferry (161 players, form for 56, Polymarket 0, Kalshi 0)
 CFB rankings: Playoff Committee Rankings (25 teams)
-Kalshi nfl: 29 games matched
+  403 from https://api.elections.kalshi.com/trade-api/v2/events
+Kalshi nfl: 0 games matched
+  403 from https://gamma-api.polymarket.com/events
 Polymarket nfl: 0 games matched
-Kalshi nhl: 36 games matched
-Polymarket nhl: 18 games matched
-Kalshi nba: 38 games matched
-Polymarket nba: 43 games matched
+  403 from https://api.elections.kalshi.com/trade-api/v2/events
+Kalshi nhl: 0 games matched
+  403 from https://gamma-api.polymarket.com/events
+Polymarket nhl: 0 games matched
+  403 from https://api.elections.kalshi.com/trade-api/v2/events
+Kalshi nba: 0 games matched
+  403 from https://gamma-api.polymarket.com/events
+Polymarket nba: 0 games matched
+  403 from https://api.elections.kalshi.com/trade-api/v2/events
 Kalshi cfb: 0 games matched
-Polymarket cfb: 1 games matched
-Kalshi ncaab: 177 games matched
+  403 from https://gamma-api.polymarket.com/events
+  403 from https://gamma-api.polymarket.com/events
+  403 from https://gamma-api.polymarket.com/events
+  403 from https://gamma-api.polymarket.com/events
+Polymarket cfb: 0 games matched
+  403 from https://api.elections.kalshi.com/trade-api/v2/events
+Kalshi ncaab: 0 games matched
+  403 from https://gamma-api.polymarket.com/events
+  403 from https://gamma-api.polymarket.com/events
+  403 from https://gamma-api.polymarket.com/events
 Polymarket ncaab: 0 games matched
 History: 484 games tracked
 Injuries nfl: 800 players
@@ -34,4 +55,4 @@ Weather: 17 outdoor games
 Props: games with lines {'nfl': 3, 'nba': 19, 'nhl': 25}
 Odds API: 0 credits this run; plan used 7412, remaining 12588; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 163 total
-Lab: 0 new picks (none), stale-price, 0 graded, 64 total
+Lab: 0 new picks (none), stale-price (no fresh Pinnacle pull this run), 0 graded, 64 total
