@@ -19,7 +19,7 @@ Polymarket nfl: 0 games matched
 Kalshi nhl: 34 games matched
 Polymarket nhl: 16 games matched
 Kalshi nba: 28 games matched
-Polymarket nba: 40 games matched
+Polymarket nba: 38 games matched
 Kalshi ncaab: 145 games matched
 Polymarket ncaab: 0 games matched
 History: 437 games tracked
