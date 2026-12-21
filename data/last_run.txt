@@ -25,12 +25,11 @@ Polymarket ncaab: 0 games matched
 History: 440 games tracked
 Injuries nfl: 800 players
 Injuries nba: 109 players
-Injuries nhl: 113 players
+Injuries nhl: 100 players
 Injuries mlb: 148 players
-Underdog of the day agreed with an existing pick on ncaab|2026-12-21|UNM|ORST (tagged); next-best underdog used
-Test picks: 1 new, 0 graded, 535 total
+Test picks: 0 new, 0 graded, 535 total
 Weather: 10 outdoor games
 Props: games with lines {'nfl': 15, 'nba': 36, 'nhl': 31}
-Odds API: 30 credits this run; plan used 8135, remaining 11865; budget 18000, reserve 1500
+Odds API: 0 credits this run; plan used 8135, remaining 11865; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 168 total
 Lab: 0 new picks (none), stale-price, 0 graded, 71 total
