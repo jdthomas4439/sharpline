@@ -27,7 +27,6 @@ Injuries nfl: 800 players
 Injuries nba: 109 players
 Injuries nhl: 99 players
 Injuries mlb: 148 players
-Grade check: every finished pick is graded
 Test picks: 0 new, 0 graded, 534 total
 Weather: 10 outdoor games
 Props: games with lines {'nfl': 14, 'nba': 26, 'nhl': 26}
