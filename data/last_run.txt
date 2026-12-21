@@ -3,33 +3,35 @@ NBA: 3702 games
 NHL: 3968 games
 MLB: 7426 games
 CFB: 3071 games
-ESPN nba: saved 3 pregame lines (archive 425)
-ESPN nhl: saved 6 pregame lines (archive 450)
+ESPN nba: saved 2 pregame lines (archive 426)
+ESPN nhl: saved 5 pregame lines (archive 450)
 ESPN mlb: saved 0 pregame lines (archive 6)
-ESPN nfl: saved 2 pregame lines (archive 132)
+ESPN nfl: saved 1 pregame lines (archive 132)
 ESPN cfb: saved 2 pregame lines (archive 436)
-ESPN ncaab: saved 49 pregame lines (archive 2216)
+ESPN ncaab: saved 48 pregame lines (archive 2216)
 NCAAB: 18771 games
 Soccer ESPN fixtures: 9 added
 Soccer: 4257 matches (48 upcoming)
+  error HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/golf/pga/scoreboard?dates=20261105 (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)'))) on https://site.api.espn.com/apis/site/v2/sports/golf/pga/scoreboard
 Golf: PGA Tour Q-School presented by Korn Ferry (161 players, form for 56, Polymarket 0, Kalshi 0)
 CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 18 games matched
 Polymarket nfl: 0 games matched
-Kalshi nhl: 37 games matched
-Polymarket nhl: 21 games matched
-Kalshi nba: 35 games matched
+Kalshi nhl: 35 games matched
+Polymarket nhl: 19 games matched
+Kalshi nba: 34 games matched
 Polymarket nba: 44 games matched
-Kalshi ncaab: 153 games matched
+Kalshi ncaab: 151 games matched
 Polymarket ncaab: 0 games matched
 History: 491 games tracked
 Injuries nfl: 800 players
-Injuries nba: 113 players
-Injuries nhl: 92 players
+Injuries nba: 111 players
+  error HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/hockey/nhl/injuries (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)'))) on https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/injuries
+Injuries nhl: 105 players
 Injuries mlb: 148 players
-Test picks: 0 new, 1 graded, 528 total
+Test picks: 0 new, 0 graded, 528 total
 Weather: 10 outdoor games
-Props: games with lines {'nfl': 15, 'nba': 27, 'nhl': 29}
-Odds API: 0 credits this run; plan used 7904, remaining 12096; budget 18000, reserve 1500
+Props: games with lines {'nfl': 14, 'nba': 27, 'nhl': 27}
+Odds API: 5 credits this run; plan used 7909, remaining 12091; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 165 total
-Lab: 0 new picks (none), stale-price, 0 graded, 64 total
+Lab: 0 new picks (none), stale-price (no fresh Pinnacle pull this run), 0 graded, 64 total
