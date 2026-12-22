@@ -10,6 +10,7 @@ ESPN nfl: saved 0 pregame lines (archive 132)
 ESPN cfb: saved 3 pregame lines (archive 436)
 ESPN ncaab: saved 52 pregame lines (archive 2271)
 NCAAB: 18771 games
+  error HTTPSConnectionPool(host='site.api.espn.com', port=443): Max retries exceeded with url: /apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261227 (Caused by SSLError(SSLError(1, '[SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1018)'))) on https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard
 Soccer ESPN fixtures: 9 added
 Soccer: 4257 matches (48 upcoming)
 Golf: PGA Tour Q-School presented by Korn Ferry (161 players, form for 56, Polymarket 0, Kalshi 0)
@@ -20,16 +21,16 @@ Kalshi nhl: 34 games matched
 Polymarket nhl: 15 games matched
 Kalshi nba: 43 games matched
 Polymarket nba: 39 games matched
-Kalshi ncaab: 121 games matched
+Kalshi ncaab: 115 games matched
 Polymarket ncaab: 0 games matched
 History: 454 games tracked
 Injuries nfl: 800 players
-Injuries nba: 110 players
-Injuries nhl: 110 players
+Injuries nba: 111 players
+Injuries nhl: 109 players
 Injuries mlb: 147 players
-Test picks: 0 new, 0 graded, 537 total
+Test picks: 0 new, 1 graded, 537 total
 Weather: 10 outdoor games
 Props: games with lines {'nfl': 15, 'nba': 24, 'nhl': 25}
-Odds API: 10 credits this run; plan used 8299, remaining 11701; budget 18000, reserve 1500
+Odds API: 5 credits this run; plan used 8304, remaining 11696; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 168 total
-Lab: 0 new picks (none), stale-price (no fresh Pinnacle pull this run), 0 graded, 73 total
+Lab: 0 new picks (none), stale-price (no fresh Pinnacle pull this run), 2 graded, 73 total
