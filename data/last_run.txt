@@ -26,12 +26,12 @@ Kalshi ncaab: 91 games matched
 Polymarket ncaab: 0 games matched
 History: 363 games tracked
 Injuries nfl: 800 players
-Injuries nba: 112 players
+Injuries nba: 113 players
 Injuries nhl: 110 players
 Injuries mlb: 147 players
-Test picks: 1 new, 0 graded, 544 total
+Test picks: 0 new, 0 graded, 544 total
 Weather: 9 outdoor games
 Props: games with lines {'nfl': 15, 'nba': 27, 'nhl': 34}
-Odds API: 30 credits this run; plan used 8517, remaining 11483; budget 18000, reserve 1500
+Odds API: 0 credits this run; plan used 8517, remaining 11483; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 173 total
-Lab: 1 new picks (stale), stale-price, 0 graded, 82 total
+Lab: 0 new picks (none), stale-price, 0 graded, 82 total
