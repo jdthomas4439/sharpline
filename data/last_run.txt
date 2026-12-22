@@ -16,10 +16,10 @@ Golf: PGA Tour Q-School presented by Korn Ferry (161 players, form for 56, Polym
 CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 16 games matched
 Polymarket nfl: 0 games matched
-Kalshi nhl: 37 games matched
+Kalshi nhl: 36 games matched
 Polymarket nhl: 13 games matched
-Kalshi nba: 36 games matched
-Polymarket nba: 36 games matched
+Kalshi nba: 35 games matched
+Polymarket nba: 35 games matched
 Kalshi cfb: 1 games matched
 Polymarket cfb: 0 games matched
 Kalshi ncaab: 91 games matched
@@ -32,6 +32,6 @@ Injuries mlb: 147 players
 Test picks: 0 new, 0 graded, 542 total
 Weather: 9 outdoor games
 Props: games with lines {'nfl': 15, 'nba': 24, 'nhl': 23}
-Odds API: 0 credits this run; plan used 8334, remaining 11666; budget 18000, reserve 1500
-Prop picks: 0 new, 0 graded, 168 total
-Lab: 0 new picks (none), stale-price (no fresh Pinnacle pull this run), 0 graded, 81 total
+Odds API: 30 credits this run; plan used 8364, remaining 11636; budget 18000, reserve 1500
+Prop picks: 0 new, 1 graded, 168 total
+Lab: 0 new picks (none), stale-price, 0 graded, 81 total
