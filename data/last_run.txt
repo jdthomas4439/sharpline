@@ -26,8 +26,8 @@ Kalshi ncaab: 91 games matched
 Polymarket ncaab: 0 games matched
 History: 363 games tracked
 Injuries nfl: 800 players
-Injuries nba: 113 players
-Injuries nhl: 109 players
+Injuries nba: 114 players
+Injuries nhl: 110 players
 Injuries mlb: 147 players
 Test picks: 0 new, 0 graded, 544 total
 Weather: 9 outdoor games
