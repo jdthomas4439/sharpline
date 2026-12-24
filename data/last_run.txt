@@ -27,9 +27,8 @@ Polymarket ncaab: 0 games matched
 History: 255 games tracked
 Injuries nfl: 800 players
 Injuries nba: 108 players
-Injuries nhl: 114 players
+Injuries nhl: 101 players
 Injuries mlb: 147 players
-Grade check: every finished pick is graded
 Test picks: 0 new, 0 graded, 551 total
 Weather: 10 outdoor games
 Props: games with lines {'nfl': 1, 'nba': 28, 'nhl': 16}
