@@ -14,7 +14,7 @@ Soccer ESPN fixtures: 10 added
 Soccer: 4268 matches (20 upcoming)
 Golf: PGA Tour Q-School presented by Korn Ferry (161 players, form for 56, Polymarket 0, Kalshi 0)
 CFB rankings: Playoff Committee Rankings (25 teams)
-Kalshi nfl: 18 games matched
+Kalshi nfl: 17 games matched
 Polymarket nfl: 0 games matched
 Kalshi nhl: 51 games matched
 Polymarket nhl: 11 games matched
@@ -26,13 +26,13 @@ Kalshi ncaab: 34 games matched
 Polymarket ncaab: 0 games matched
 History: 203 games tracked
 Injuries nfl: 800 players
-Injuries nba: 114 players
+Injuries nba: 113 players
 Injuries nhl: 114 players
 Injuries mlb: 147 players
 Underdog of the day agreed with an existing pick on nba|2026-12-25|OKC|MIN (tagged); next-best underdog used
-Test picks: 0 new, 0 graded, 556 total
-Weather: 9 outdoor games
+Test picks: 0 new, 1 graded, 556 total
+Weather: 8 outdoor games
 Props: games with lines {'nfl': 4, 'nba': 23, 'nhl': 11}
-Odds API: 30 credits this run; plan used 9599, remaining 10401; budget 18000, reserve 1500
+Odds API: 0 credits this run; plan used 9599, remaining 10401; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 175 total
-Lab: 0 new picks (none), stale-price, 0 graded, 96 total
+Lab: 0 new picks (none), stale-price, 1 graded, 96 total
