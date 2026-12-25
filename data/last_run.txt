@@ -1,4 +1,3 @@
-  503 from https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv
 NFL: 1631 games
 NBA: 3702 games
 NHL: 3968 games
