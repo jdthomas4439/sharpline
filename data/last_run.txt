@@ -18,7 +18,7 @@ Kalshi nfl: 18 games matched
 Polymarket nfl: 0 games matched
 Kalshi nhl: 51 games matched
 Polymarket nhl: 11 games matched
-Kalshi nba: 30 games matched
+Kalshi nba: 32 games matched
 Polymarket nba: 44 games matched
 Kalshi cfb: 4 games matched
 Polymarket cfb: 4 games matched
@@ -26,13 +26,13 @@ Kalshi ncaab: 34 games matched
 Polymarket ncaab: 0 games matched
 History: 203 games tracked
 Injuries nfl: 800 players
-Injuries nba: 113 players
-Injuries nhl: 101 players
+Injuries nba: 114 players
+Injuries nhl: 114 players
 Injuries mlb: 147 players
 Underdog of the day agreed with an existing pick on nba|2026-12-25|OKC|MIN (tagged); next-best underdog used
 Test picks: 0 new, 0 graded, 556 total
 Weather: 9 outdoor games
 Props: games with lines {'nfl': 4, 'nba': 23, 'nhl': 11}
-Odds API: 0 credits this run; plan used 9569, remaining 10431; budget 18000, reserve 1500
+Odds API: 30 credits this run; plan used 9599, remaining 10401; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 175 total
-Lab: 0 new picks (none), stale-price (no fresh Pinnacle pull this run), 0 graded, 96 total
+Lab: 0 new picks (none), stale-price, 0 graded, 96 total
