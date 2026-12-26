@@ -6,7 +6,7 @@ CFB: 3071 games
 ESPN nba: saved 6 pregame lines (archive 466)
 ESPN nhl: saved 18 pregame lines (archive 479)
 ESPN mlb: saved 0 pregame lines (archive 6)
-ESPN nfl: saved 11 pregame lines (archive 147)
+ESPN nfl: saved 10 pregame lines (archive 147)
 ESPN cfb: saved 2 pregame lines (archive 436)
 ESPN ncaab: saved 0 pregame lines (archive 2306)
 NCAAB: 18771 games
@@ -27,11 +27,11 @@ Polymarket ncaab: 0 games matched
 History: 260 games tracked
 Injuries nfl: 800 players
 Injuries nba: 107 players
-Injuries nhl: 109 players
+Injuries nhl: 96 players
 Injuries mlb: 147 players
 Test picks: 0 new, 0 graded, 564 total
 Weather: 7 outdoor games
 Props: games with lines {'nfl': 6, 'nba': 28, 'nhl': 11}
-Odds API: 5 credits this run; plan used 9981, remaining 10019; budget 18000, reserve 1500
+Odds API: 0 credits this run; plan used 9981, remaining 10019; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 176 total
-Lab: 0 new picks (none), stale-price, 0 graded, 104 total
+Lab: 0 new picks (none), stale-price (no fresh Pinnacle pull this run), 0 graded, 104 total
