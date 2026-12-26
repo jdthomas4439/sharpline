@@ -27,11 +27,11 @@ Polymarket ncaab: 0 games matched
 History: 245 games tracked
 Injuries nfl: 800 players
 Injuries nba: 110 players
-Injuries nhl: 101 players
+Injuries nhl: 114 players
 Injuries mlb: 147 players
 Test picks: 0 new, 0 graded, 561 total
 Weather: 7 outdoor games
-Props: games with lines {'nfl': 4, 'nba': 20, 'nhl': 0}
-Odds API: 0 credits this run; plan used 9765, remaining 10235; budget 18000, reserve 1500
-Prop picks: 0 new, 0 graded, 175 total
+Props: games with lines {'nfl': 6, 'nba': 28, 'nhl': 11}
+Odds API: 95 credits this run; plan used 9860, remaining 10140; budget 18000, reserve 1500
+Prop picks: 1 new, 0 graded, 176 total
 Lab: 0 new picks (none), stale-price (no fresh Pinnacle pull this run), 0 graded, 104 total
