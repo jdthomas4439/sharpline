@@ -12,14 +12,16 @@ ESPN ncaab: saved 0 pregame lines (archive 2306)
 NCAAB: 18771 games
 Soccer ESPN fixtures: 30 added
 Soccer: 4288 matches (40 upcoming)
+  429 from https://api.elections.kalshi.com/trade-api/v2/events
+  429 from https://api.elections.kalshi.com/trade-api/v2/events
 Golf: PGA Tour Q-School presented by Korn Ferry (161 players, form for 56, Polymarket 0, Kalshi 0)
 CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 27 games matched
 Polymarket nfl: 0 games matched
 Kalshi nhl: 54 games matched
 Polymarket nhl: 11 games matched
-Kalshi nba: 37 games matched
-Polymarket nba: 42 games matched
+Kalshi nba: 36 games matched
+Polymarket nba: 41 games matched
 Kalshi cfb: 4 games matched
 Polymarket cfb: 4 games matched
 Kalshi ncaab: 85 games matched
@@ -27,11 +29,11 @@ Polymarket ncaab: 0 games matched
 History: 242 games tracked
 Injuries nfl: 800 players
 Injuries nba: 111 players
-Injuries nhl: 114 players
+Injuries nhl: 101 players
 Injuries mlb: 147 players
 Test picks: 0 new, 0 graded, 561 total
 Weather: 7 outdoor games
 Props: games with lines {'nfl': 4, 'nba': 20, 'nhl': 0}
-Odds API: 30 credits this run; plan used 9705, remaining 10295; budget 18000, reserve 1500
+Odds API: 0 credits this run; plan used 9705, remaining 10295; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 175 total
 Lab: 0 new picks (none), stale-price, 0 graded, 104 total
