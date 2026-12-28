@@ -10,6 +10,7 @@ ESPN nfl: saved 1 pregame lines (archive 148)
 ESPN cfb: saved 5 pregame lines (archive 436)
 ESPN ncaab: saved 15 pregame lines (archive 2321)
 NCAAB: 18771 games
+  error ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')) on https://www.football-data.co.uk/fixtures.csv
 Soccer ESPN fixtures: 46 added
 Soccer: 4304 matches (56 upcoming)
 Golf: PGA Tour Q-School presented by Korn Ferry (161 players, form for 56, Polymarket 0, Kalshi 0)
@@ -27,11 +28,12 @@ Polymarket ncaab: 0 games matched
 History: 360 games tracked
 Injuries nfl: 800 players
 Injuries nba: 119 players
-Injuries nhl: 107 players
+Injuries nhl: 120 players
 Injuries mlb: 147 players
+Underdog of the day agreed with an existing pick on nhl|2026-12-28|SJS|WPG (tagged); next-best underdog used
 Test picks: 0 new, 0 graded, 577 total
 Weather: 12 outdoor games
 Props: games with lines {'nfl': 15, 'nba': 29, 'nhl': 25}
-Odds API: 0 credits this run; plan used 10794, remaining 9206; budget 18000, reserve 1500
+Odds API: 30 credits this run; plan used 10824, remaining 9176; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 185 total
-Lab: 0 new picks (none), stale-price (no fresh Pinnacle pull this run), 0 graded, 119 total
+Lab: 0 new picks (none), stale-price, 0 graded, 119 total
