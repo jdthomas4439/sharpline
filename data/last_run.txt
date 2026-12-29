@@ -10,8 +10,8 @@ ESPN nfl: saved 0 pregame lines (archive 148)
 ESPN cfb: saved 6 pregame lines (archive 437)
 ESPN ncaab: saved 55 pregame lines (archive 2372)
 NCAAB: 18771 games
-Soccer ESPN fixtures: 53 added
-Soccer: 4311 matches (63 upcoming)
+Soccer ESPN fixtures: 44 added
+Soccer: 4312 matches (54 upcoming)
 Golf: PGA Tour Q-School presented by Korn Ferry (161 players, form for 56, Polymarket 0, Kalshi 0)
 CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 16 games matched
