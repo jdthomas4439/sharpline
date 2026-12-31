@@ -4,11 +4,11 @@ NHL: 3968 games
 MLB: 7426 games
 CFB: 3073 games
 ESPN nba: saved 8 pregame lines (archive 506)
-ESPN nhl: saved 13 pregame lines (archive 515)
+ESPN nhl: saved 9 pregame lines (archive 515)
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 1 pregame lines (archive 149)
-ESPN cfb: saved 6 pregame lines (archive 440)
-ESPN ncaab: saved 38 pregame lines (archive 2456)
+ESPN cfb: saved 5 pregame lines (archive 440)
+ESPN ncaab: saved 30 pregame lines (archive 2456)
 NCAAB: 18772 games
 Soccer ESPN fixtures: 56 added
 Soccer: 4324 matches (66 upcoming)
@@ -26,12 +26,12 @@ Kalshi ncaab: 219 games matched
 Polymarket ncaab: 0 games matched
 History: 484 games tracked
 Injuries nfl: 800 players
-Injuries nba: 119 players
-Injuries nhl: 109 players
+Injuries nba: 120 players
+Injuries nhl: 95 players
 Injuries mlb: 147 players
 Test picks: 0 new, 0 graded, 601 total
 Weather: 12 outdoor games
-Props: games with lines {'nfl': 2, 'nba': 28, 'nhl': 31}
-Odds API: 0 credits this run; plan used 12059, remaining 7941; budget 18000, reserve 1500
+Props: games with lines {'nfl': 2, 'nba': 28, 'nhl': 30}
+Odds API: 5 credits this run; plan used 12064, remaining 7936; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 192 total
 Lab: 0 new picks (none), stale-price (no fresh Pinnacle pull this run), 0 graded, 140 total
