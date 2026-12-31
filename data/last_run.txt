@@ -29,9 +29,9 @@ Injuries nfl: 800 players
 Injuries nba: 114 players
 Injuries nhl: 113 players
 Injuries mlb: 147 players
-Test picks: 0 new, 0 graded, 599 total
+Test picks: 1 new, 0 graded, 600 total
 Weather: 12 outdoor games
 Props: games with lines {'nfl': 2, 'nba': 28, 'nhl': 31}
-Odds API: 86 credits this run; plan used 11957, remaining 8043; budget 18000, reserve 1500
+Odds API: 0 credits this run; plan used 11957, remaining 8043; budget 18000, reserve 1500
 Prop picks: 0 new, 0 graded, 192 total
 Lab: 0 new picks (none), stale-price (no fresh Pinnacle pull this run), 0 graded, 140 total
