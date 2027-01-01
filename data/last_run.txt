@@ -3,12 +3,12 @@ NBA: 3702 games
 NHL: 3968 games
 MLB: 7426 games
 CFB: 3073 games
-ESPN nba: saved 6 pregame lines (archive 512)
+ESPN nba: saved 5 pregame lines (archive 512)
 ESPN nhl: saved 15 pregame lines (archive 529)
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 2 pregame lines (archive 151)
 ESPN cfb: saved 5 pregame lines (archive 441)
-ESPN ncaab: saved 45 pregame lines (archive 2510)
+ESPN ncaab: saved 44 pregame lines (archive 2511)
 NCAAB: 18772 games
 Soccer ESPN fixtures: 21 added
 Soccer: 4328 matches (60 upcoming)
@@ -16,9 +16,9 @@ Golf: The American Express (0 players, form for 0, Polymarket 0, Kalshi 0)
 CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 15 games matched
 Polymarket nfl: 0 games matched
-Kalshi nhl: 54 games matched
-Polymarket nhl: 28 games matched
-Kalshi nba: 32 games matched
+Kalshi nhl: 53 games matched
+Polymarket nhl: 27 games matched
+Kalshi nba: 34 games matched
 Polymarket nba: 40 games matched
 Kalshi cfb: 2 games matched
 Polymarket cfb: 3 games matched
