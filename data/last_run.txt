@@ -10,7 +10,6 @@ ESPN nfl: saved 2 pregame lines (archive 151)
 ESPN cfb: saved 7 pregame lines (archive 440)
 ESPN ncaab: saved 12 pregame lines (archive 2468)
 NCAAB: 18772 games
-  error HTTPSConnectionPool(host='www.football-data.co.uk', port=443): Read timed out. (read timeout=40) on https://www.football-data.co.uk/mmz4281/2425/I1.csv
 Soccer ESPN fixtures: 21 added
 Soccer: 4328 matches (60 upcoming)
 Golf: The American Express (0 players, form for 0, Polymarket 0, Kalshi 0)
