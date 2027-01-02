@@ -19,12 +19,12 @@ Polymarket nfl: 0 games matched
 Kalshi nhl: 54 games matched
 Polymarket nhl: 23 games matched
 Kalshi nba: 36 games matched
-Polymarket nba: 39 games matched
+Polymarket nba: 41 games matched
 Kalshi cfb: 1 games matched
 Polymarket cfb: 1 games matched
 Kalshi ncaab: 215 games matched
 Polymarket ncaab: 0 games matched
-History: 426 games tracked
+History: 428 games tracked
 Injuries nfl: 800 players
 Injuries nba: 132 players
 Injuries nhl: 111 players
