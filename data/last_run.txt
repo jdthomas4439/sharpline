@@ -3,7 +3,7 @@ NBA: 3702 games
 NHL: 3968 games
 MLB: 7426 games
 CFB: 3073 games
-ESPN nba: saved 8 pregame lines (archive 518)
+ESPN nba: saved 8 pregame lines (archive 519)
 ESPN nhl: saved 14 pregame lines (archive 529)
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 2 pregame lines (archive 151)
@@ -16,7 +16,7 @@ Golf: The American Express (0 players, form for 0, Polymarket 0, Kalshi 0)
 CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 15 games matched
 Polymarket nfl: 0 games matched
-Kalshi nhl: 50 games matched
+Kalshi nhl: 49 games matched
 Polymarket nhl: 24 games matched
 Kalshi nba: 41 games matched
 Polymarket nba: 40 games matched
@@ -27,11 +27,11 @@ Polymarket ncaab: 0 games matched
 History: 464 games tracked
 Injuries nfl: 800 players
 Injuries nba: 129 players
-Injuries nhl: 111 players
+Injuries nhl: 99 players
 Injuries mlb: 147 players
 Test picks: 0 new, 0 graded, 609 total
 Weather: 11 outdoor games
 Props: games with lines {'nfl': 1, 'nba': 24, 'nhl': 22}
 Odds API: 0 credits this run; plan used 384, remaining 19616; budget 18000, reserve 1500
-Prop picks: 0 new, 0 graded, 193 total
+Prop picks: 0 new, 1 graded, 193 total
 Lab: 0 new picks (none), stale-price (no fresh Pinnacle pull this run), 0 graded, 145 total
