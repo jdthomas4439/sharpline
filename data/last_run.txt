@@ -16,22 +16,22 @@ Golf: The American Express (0 players, form for 0, Polymarket 0, Kalshi 0)
 CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 15 games matched
 Polymarket nfl: 0 games matched
-Kalshi nhl: 49 games matched
-Polymarket nhl: 24 games matched
+Kalshi nhl: 52 games matched
+Polymarket nhl: 23 games matched
 Kalshi nba: 41 games matched
 Polymarket nba: 40 games matched
 Kalshi cfb: 1 games matched
 Polymarket cfb: 3 games matched
-Kalshi ncaab: 203 games matched
+Kalshi ncaab: 212 games matched
 Polymarket ncaab: 0 games matched
-History: 464 games tracked
+History: 477 games tracked
 Injuries nfl: 800 players
-Injuries nba: 129 players
-Injuries nhl: 99 players
+Injuries nba: 131 players
+Injuries nhl: 111 players
 Injuries mlb: 147 players
 Test picks: 0 new, 0 graded, 609 total
 Weather: 11 outdoor games
-Props: games with lines {'nfl': 1, 'nba': 24, 'nhl': 22}
+Props: games with lines {'nfl': 1, 'nba': 24, 'nhl': 20}
 Odds API: 0 credits this run; plan used 384, remaining 19616; budget 18000, reserve 1500
-Prop picks: 0 new, 1 graded, 193 total
+Prop picks: 0 new, 0 graded, 193 total
 Lab: 0 new picks (none), stale-price (no fresh Pinnacle pull this run), 0 graded, 145 total
