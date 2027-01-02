@@ -7,8 +7,8 @@ ESPN nba: saved 10 pregame lines (archive 522)
 ESPN nhl: saved 19 pregame lines (archive 534)
 ESPN mlb: saved 0 pregame lines (archive 6)
 ESPN nfl: saved 14 pregame lines (archive 163)
-ESPN cfb: saved 5 pregame lines (archive 441)
-ESPN ncaab: saved 137 pregame lines (archive 2605)
+ESPN cfb: saved 4 pregame lines (archive 441)
+ESPN ncaab: saved 128 pregame lines (archive 2605)
 NCAAB: 18772 games
 Soccer ESPN fixtures: 32 added
 Soccer: 4339 matches (71 upcoming)
@@ -16,7 +16,7 @@ Golf: The American Express (0 players, form for 0, Polymarket 0, Kalshi 0)
 CFB rankings: Playoff Committee Rankings (25 teams)
 Kalshi nfl: 15 games matched
 Polymarket nfl: 0 games matched
-Kalshi nhl: 54 games matched
+Kalshi nhl: 55 games matched
 Polymarket nhl: 23 games matched
 Kalshi nba: 36 games matched
 Polymarket nba: 41 games matched
@@ -24,10 +24,10 @@ Kalshi cfb: 1 games matched
 Polymarket cfb: 1 games matched
 Kalshi ncaab: 216 games matched
 Polymarket ncaab: 0 games matched
-History: 431 games tracked
+History: 432 games tracked
 Injuries nfl: 800 players
-Injuries nba: 134 players
-Injuries nhl: 100 players
+Injuries nba: 130 players
+Injuries nhl: 112 players
 Injuries mlb: 147 players
 Test picks: 0 new, 0 graded, 616 total
 Weather: 11 outdoor games
